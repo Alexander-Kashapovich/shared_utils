@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bybxao1susgmt"]
+
+[ext_resource type="Script" uid="uid://cv4kdtmirmc0" path="res://addons/gusi_sequensor/sequence.gd" id="1_8pk6l"]
+[ext_resource type="Resource" uid="uid://y622ahvjw303" path="res://addons/gusi_sequensor/_test/template.tres" id="2_jlny5"]
+[ext_resource type="Script" uid="uid://ckqk3ybulplaa" path="res://addons/gusi_sequensor/_test/test.gd" id="3_mv5xy"]
+
+[sub_resource type="Curve" id="Curve_siou0"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.32512313, 0.46067423), 0.0, 0.0, 0, 0, Vector2(0.7389162, 0.48314613), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[node name="Test" type="Node2D" unique_id=36898893]
+script = ExtResource("1_8pk6l")
+_target_intens = SubResource("Curve_siou0")
+temperature = 0.89
+unique_pity_penalty = 0.33
+random_pity_peanlty = 0.952
+pity_cap = 3.0445
+pity_k = 0.479
+
+[node name="Drawer" type="Node2D" parent="." unique_id=893765219 node_paths=PackedStringArray("seq")]
+position = Vector2(16, 46)
+script = ExtResource("3_mv5xy")
+deep = 100
+simple_lines = 16
+seq = NodePath("..")
+template = ExtResource("2_jlny5")

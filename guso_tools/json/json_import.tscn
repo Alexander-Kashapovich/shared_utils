@@ -1,0 +1,368 @@
+[gd_scene format=3 uid="uid://bsshqjvlkp1mr"]
+
+[ext_resource type="Script" uid="uid://kix868d6d0dq" path="res://addons/guso_tools/json/json_import.gd" id="1_wkliw"]
+[ext_resource type="Script" uid="uid://cpals1rp0pqky" path="res://addons/Link to guso_events/event.gd" id="2_mco0m"]
+[ext_resource type="Script" uid="uid://b02rtgaufo7ek" path="res://addons/Link to guso_events/answers/answer.gd" id="3_r1347"]
+[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="4_wi58d"]
+[ext_resource type="Script" uid="uid://poxgkny4lixs" path="res://addons/Link to guso_events/actions/probability.gd" id="5_m2v5s"]
+[ext_resource type="Script" uid="uid://cm28cnngmxsbr" path="res://addons/Link to guso_events/answers/trialed_answer.gd" id="6_mny8r"]
+[ext_resource type="Script" uid="uid://y8sct8m1wbx5" path="res://addons/Link to guso_events/answers/tests/answer_trial.gd" id="7_sjo06"]
+[ext_resource type="Script" uid="uid://c5dq5r7hsclxt" path="res://addons/Link to guso_events/blackboard_items/bb.gd" id="8_j4653"]
+
+[sub_resource type="Resource" id="Resource_tsap1"]
+script = ExtResource("3_r1347")
+_text = "Cock"
+metadata/_custom_type_script = "uid://b02rtgaufo7ek"
+
+[sub_resource type="Resource" id="Resource_1h2ks"]
+script = ExtResource("5_m2v5s")
+metadata/_custom_type_script = "uid://poxgkny4lixs"
+
+[sub_resource type="Resource" id="Resource_csljp"]
+script = ExtResource("6_mny8r")
+action = SubResource("Resource_1h2ks")
+metadata/_custom_type_script = "uid://cm28cnngmxsbr"
+
+[sub_resource type="Resource" id="Resource_x3kkm"]
+script = ExtResource("8_j4653")
+editor_bb = Dictionary[String, Variant]({})
+
+[sub_resource type="Resource" id="Resource_f56j2"]
+script = ExtResource("4_wi58d")
+_text = "Ciciricki"
+_italic = true
+_color = Color(0.9372549, 0.5254902, 0.5254902, 1)
+_answers = Array[ExtResource("3_r1347")]([SubResource("Resource_tsap1"), SubResource("Resource_csljp")])
+bb_update = SubResource("Resource_x3kkm")
+metadata/_custom_type_script = "uid://bew0kola6bbvd"
+
+[sub_resource type="Resource" id="Resource_sa10y"]
+script = ExtResource("2_mco0m")
+start_pages = Dictionary[int, ExtResource("4_wi58d")]({
+0: SubResource("Resource_f56j2")
+})
+start_page = SubResource("Resource_f56j2")
+metadata/_custom_type_script = "uid://cpals1rp0pqky"
+
+[node name="JsonImport" type="Node2D" unique_id=227321962]
+script = ExtResource("1_wkliw")
+event = SubResource("Resource_sa10y")
+json = "{
+	\"props\": [
+		\"resource_local_to_scene\",
+		false,
+		\"resource_name\",
+		\"s:\",
+		\"script\",
+		\"s:res://addons/Link to guso_events/event.gd\",
+		\"pre_action\",
+		null,
+		\"pre_action_ctx\",
+		null,
+		\"start_pages\",
+		{
+			\"args\": [
+				\"i:0\",
+				{
+					\"props\": [
+						\"resource_local_to_scene\",
+						false,
+						\"resource_name\",
+						\"s:\",
+						\"script\",
+						\"s:res://addons/Link to guso_events/page/event_page.gd\",
+						\"_text\",
+						\"s:Ciciricki\",
+						\"_italic\",
+						true,
+						\"_color\",
+						{
+							\"args\": [
+								0.937254905700684,
+								0.52549022436142,
+								0.52549022436142,
+								1.0
+							],
+							\"type\": \"Color\"
+						},
+						\"_answers\",
+						{
+							\"args\": [
+								{
+									\"props\": [
+										\"resource_local_to_scene\",
+										false,
+										\"resource_name\",
+										\"s:\",
+										\"script\",
+										\"s:res://addons/Link to guso_events/answers/answer.gd\",
+										\"_text\",
+										\"s:Cock\",
+										\"action\",
+										null,
+										\"_results_str\",
+										{
+											\"args\": [],
+											\"key_type\": \"int\",
+											\"type\": \"Dictionary\",
+											\"value_type\": \"String\"
+										},
+										\"_results_res\",
+										{
+											\"args\": [],
+											\"key_type\": \"int\",
+											\"type\": \"Dictionary\",
+											\"value_type\": \"res://addons/Link to guso_events/page/event_page.gd\"
+										},
+										\"metadata/_custom_type_script\",
+										\"s:uid://b02rtgaufo7ek\"
+									],
+									\"type\": \"Resource\"
+								},
+								{
+									\"props\": [
+										\"resource_local_to_scene\",
+										false,
+										\"resource_name\",
+										\"s:\",
+										\"script\",
+										\"s:res://addons/Link to guso_events/answers/trialed_answer.gd\",
+										\"trials\",
+										{
+											\"args\": [],
+											\"elem_type\": \"res://addons/Link to guso_events/answers/tests/answer_trial.gd\",
+											\"type\": \"Array\"
+										},
+										\"fail_text\",
+										\"s:\",
+										\"flags\",
+										\"i:0\",
+										\"_text\",
+										\"s:[s]FORGOT[/s]\",
+										\"action\",
+										{
+											\"props\": [
+												\"resource_local_to_scene\",
+												false,
+												\"resource_name\",
+												\"s:\",
+												\"script\",
+												\"s:res://addons/Link to guso_events/actions/probability.gd\",
+												\"chance_bb_key\",
+												\"s:\",
+												\"chance\",
+												\"f:0.0\",
+												\"metadata/_custom_type_script\",
+												\"s:uid://poxgkny4lixs\"
+											],
+											\"type\": \"Resource\"
+										},
+										\"_results_str\",
+										{
+											\"args\": [],
+											\"key_type\": \"int\",
+											\"type\": \"Dictionary\",
+											\"value_type\": \"String\"
+										},
+										\"_results_res\",
+										{
+											\"args\": [],
+											\"key_type\": \"int\",
+											\"type\": \"Dictionary\",
+											\"value_type\": \"res://addons/Link to guso_events/page/event_page.gd\"
+										},
+										\"metadata/_custom_type_script\",
+										\"s:uid://cm28cnngmxsbr\"
+									],
+									\"type\": \"Resource\"
+								}
+							],
+							\"elem_type\": \"res://addons/Link to guso_events/answers/answer.gd\",
+							\"type\": \"Array\"
+						},
+						\"bb_update\",
+						{
+							\"props\": [
+								\"resource_local_to_scene\",
+								false,
+								\"resource_name\",
+								\"s:\",
+								\"script\",
+								\"s:res://addons/Link to guso_events/blackboard_items/bb.gd\",
+								\"_data\",
+								{
+									\"args\": [],
+									\"key_type\": \"String\",
+									\"type\": \"Dictionary\"
+								},
+								\"editor_bb\",
+								{
+									\"args\": [],
+									\"key_type\": \"String\",
+									\"type\": \"Dictionary\"
+								}
+							],
+							\"type\": \"Resource\"
+						},
+						\"metadata/_custom_type_script\",
+						\"s:uid://bew0kola6bbvd\"
+					],
+					\"type\": \"Resource\"
+				}
+			],
+			\"key_type\": \"int\",
+			\"type\": \"Dictionary\",
+			\"value_type\": \"res://addons/Link to guso_events/page/event_page.gd\"
+		},
+		\"start_page\",
+		{
+			\"props\": [
+				\"resource_local_to_scene\",
+				false,
+				\"resource_name\",
+				\"s:\",
+				\"script\",
+				\"s:res://addons/Link to guso_events/page/event_page.gd\",
+				\"_text\",
+				\"s:Ciciricki\",
+				\"_italic\",
+				true,
+				\"_color\",
+				{
+					\"args\": [
+						0.937254905700684,
+						0.52549022436142,
+						0.52549022436142,
+						1.0
+					],
+					\"type\": \"Color\"
+				},
+				\"_answers\",
+				{
+					\"args\": [
+						{
+							\"props\": [
+								\"resource_local_to_scene\",
+								false,
+								\"resource_name\",
+								\"s:\",
+								\"script\",
+								\"s:res://addons/Link to guso_events/answers/answer.gd\",
+								\"_text\",
+								\"s:Cock\",
+								\"action\",
+								null,
+								\"_results_str\",
+								{
+									\"args\": [],
+									\"key_type\": \"int\",
+									\"type\": \"Dictionary\",
+									\"value_type\": \"String\"
+								},
+								\"_results_res\",
+								{
+									\"args\": [],
+									\"key_type\": \"int\",
+									\"type\": \"Dictionary\",
+									\"value_type\": \"res://addons/Link to guso_events/page/event_page.gd\"
+								},
+								\"metadata/_custom_type_script\",
+								\"s:uid://b02rtgaufo7ek\"
+							],
+							\"type\": \"Resource\"
+						},
+						{
+							\"props\": [
+								\"resource_local_to_scene\",
+								false,
+								\"resource_name\",
+								\"s:\",
+								\"script\",
+								\"s:res://addons/Link to guso_events/answers/trialed_answer.gd\",
+								\"trials\",
+								{
+									\"args\": [],
+									\"elem_type\": \"res://addons/Link to guso_events/answers/tests/answer_trial.gd\",
+									\"type\": \"Array\"
+								},
+								\"fail_text\",
+								\"s:\",
+								\"flags\",
+								\"i:0\",
+								\"_text\",
+								\"s:[s]FORGOT[/s]\",
+								\"action\",
+								{
+									\"props\": [
+										\"resource_local_to_scene\",
+										false,
+										\"resource_name\",
+										\"s:\",
+										\"script\",
+										\"s:res://addons/Link to guso_events/actions/probability.gd\",
+										\"chance_bb_key\",
+										\"s:\",
+										\"chance\",
+										\"f:0.0\",
+										\"metadata/_custom_type_script\",
+										\"s:uid://poxgkny4lixs\"
+									],
+									\"type\": \"Resource\"
+								},
+								\"_results_str\",
+								{
+									\"args\": [],
+									\"key_type\": \"int\",
+									\"type\": \"Dictionary\",
+									\"value_type\": \"String\"
+								},
+								\"_results_res\",
+								{
+									\"args\": [],
+									\"key_type\": \"int\",
+									\"type\": \"Dictionary\",
+									\"value_type\": \"res://addons/Link to guso_events/page/event_page.gd\"
+								},
+								\"metadata/_custom_type_script\",
+								\"s:uid://cm28cnngmxsbr\"
+							],
+							\"type\": \"Resource\"
+						}
+					],
+					\"elem_type\": \"res://addons/Link to guso_events/answers/answer.gd\",
+					\"type\": \"Array\"
+				},
+				\"bb_update\",
+				{
+					\"props\": [
+						\"resource_local_to_scene\",
+						false,
+						\"resource_name\",
+						\"s:\",
+						\"script\",
+						\"s:res://addons/Link to guso_events/blackboard_items/bb.gd\",
+						\"_data\",
+						{
+							\"args\": [],
+							\"key_type\": \"String\",
+							\"type\": \"Dictionary\"
+						},
+						\"editor_bb\",
+						{
+							\"args\": [],
+							\"key_type\": \"String\",
+							\"type\": \"Dictionary\"
+						}
+					],
+					\"type\": \"Resource\"
+				},
+				\"metadata/_custom_type_script\",
+				\"s:uid://bew0kola6bbvd\"
+			],
+			\"type\": \"Resource\"
+		},
+		\"metadata/_custom_type_script\",
+		\"s:uid://cpals1rp0pqky\"
+	],
+	\"type\": \"Resource\"
+}"

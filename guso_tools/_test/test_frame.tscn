@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cgm3h1i3yaxa"]
+
+[ext_resource type="Script" uid="uid://bfi1722m5fgda" path="res://addons/guso_tools/_test/test_frame.gd" id="1_0ml0r"]
+
+[node name="TestFrame" type="PanelContainer" unique_id=765913233]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -18.5
+offset_top = -29.0
+offset_right = 18.5
+offset_bottom = 29.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0ml0r")
+
+[node name="1" type="VBoxContainer" parent="." unique_id=388433539]
+layout_mode = 2
+
+[node name="Nom" type="Label" parent="1" unique_id=1723515688]
+layout_mode = 2
+text = "nom"
+
+[node name="Button" type="Button" parent="1" unique_id=1275547593]
+layout_mode = 2
+text = "Exit"

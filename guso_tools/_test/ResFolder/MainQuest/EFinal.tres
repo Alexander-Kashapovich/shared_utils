@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="GusoEvent" format=3 uid="uid://c3jseo3ssxfrd"]
+
+[ext_resource type="Script" uid="uid://cpals1rp0pqky" path="res://addons/Link to guso_events/event.gd" id="1_cwkjd"]
+[ext_resource type="Resource" uid="uid://chb8yy7vtvy1e" path="res://addons/guso_tools/_test/ResFolder/MainQuest/Norm.tres" id="2_w1rjr"]
+[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="3_buurl"]
+
+[resource]
+script = ExtResource("1_cwkjd")
+start_pages = Dictionary[int, ExtResource("3_buurl")]({
+0: ExtResource("2_w1rjr")
+})
+start_page = ExtResource("2_w1rjr")

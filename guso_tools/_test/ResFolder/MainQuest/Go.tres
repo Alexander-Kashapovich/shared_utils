@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="GusoAnswer" format=3 uid="uid://d1820hxyi54m2"]
+
+[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="1_m71gu"]
+[ext_resource type="Script" uid="uid://b02rtgaufo7ek" path="res://addons/Link to guso_events/answers/answer.gd" id="2_qq3mn"]
+
+[resource]
+script = ExtResource("2_qq3mn")
+_text = "Go"

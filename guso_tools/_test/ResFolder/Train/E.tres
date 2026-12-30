@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="GusoEvent" format=3 uid="uid://hswim5nmewim"]
+
+[ext_resource type="Script" uid="uid://cpals1rp0pqky" path="res://addons/Link to guso_events/event.gd" id="1_58pr1"]
+[ext_resource type="Resource" uid="uid://crg480t0u8svq" path="res://addons/guso_tools/_test/ResFolder/Train/P.tres" id="2_awagp"]
+[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="3_ecq0i"]
+
+[resource]
+script = ExtResource("1_58pr1")
+start_pages = Dictionary[int, ExtResource("3_ecq0i")]({
+0: ExtResource("2_awagp")
+})
+start_page = ExtResource("2_awagp")

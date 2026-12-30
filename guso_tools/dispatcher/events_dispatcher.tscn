@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://bhthgkl6g82ik"]
+
+[ext_resource type="Script" uid="uid://wqerqb5oprxh" path="res://addons/guso_tools/dispatcher/events_dispatcher.gd" id="1_57by2"]
+[ext_resource type="Script" uid="uid://cpals1rp0pqky" path="res://addons/Link to guso_events/event.gd" id="2_p1pcp"]
+[ext_resource type="Script" uid="uid://b02rtgaufo7ek" path="res://addons/Link to guso_events/answers/answer.gd" id="3_wjuf8"]
+[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="4_6blos"]
+[ext_resource type="Script" uid="uid://poxgkny4lixs" path="res://addons/Link to guso_events/actions/probability.gd" id="5_8rfge"]
+[ext_resource type="Script" uid="uid://cm28cnngmxsbr" path="res://addons/Link to guso_events/answers/trialed_answer.gd" id="6_a4q6r"]
+[ext_resource type="Script" uid="uid://y8sct8m1wbx5" path="res://addons/Link to guso_events/answers/tests/answer_trial.gd" id="7_5ctdu"]
+[ext_resource type="Script" uid="uid://c5dq5r7hsclxt" path="res://addons/Link to guso_events/blackboard_items/bb.gd" id="8_jotv5"]
+
+[sub_resource type="Resource" id="Resource_8rfge"]
+script = ExtResource("8_jotv5")
+editor_bb = Dictionary[String, Variant]({})
+
+[sub_resource type="Resource" id="Resource_wjuf8"]
+script = ExtResource("4_6blos")
+_text = "aaaaaaa"
+bb_update = SubResource("Resource_8rfge")
+metadata/_custom_type_script = "uid://bew0kola6bbvd"
+
+[sub_resource type="Resource" id="Resource_p1pcp"]
+script = ExtResource("3_wjuf8")
+_text = "[s]FORGOT[/s]ddd"
+_results_res = Dictionary[int, ExtResource("4_6blos")]({
+0: SubResource("Resource_wjuf8")
+})
+metadata/_custom_type_script = "uid://b02rtgaufo7ek"
+
+[sub_resource type="Resource" id="Resource_6blos"]
+script = ExtResource("3_wjuf8")
+_text = "Exir"
+metadata/_custom_type_script = "uid://b02rtgaufo7ek"
+
+[sub_resource type="Resource" id="Resource_a4q6r"]
+script = ExtResource("8_jotv5")
+editor_bb = Dictionary[String, Variant]({})
+
+[sub_resource type="Resource" id="Resource_57by2"]
+script = ExtResource("4_6blos")
+_text = "sdfsdfsdf"
+_answers = Array[ExtResource("3_wjuf8")]([SubResource("Resource_p1pcp"), SubResource("Resource_6blos")])
+bb_update = SubResource("Resource_a4q6r")
+metadata/_custom_type_script = "uid://bew0kola6bbvd"
+
+[sub_resource type="Resource" id="Resource_tsap1"]
+script = ExtResource("3_wjuf8")
+_text = "Cock"
+_results_res = Dictionary[int, ExtResource("4_6blos")]({
+0: SubResource("Resource_57by2")
+})
+metadata/_custom_type_script = "uid://b02rtgaufo7ek"
+
+[sub_resource type="Resource" id="Resource_1h2ks"]
+script = ExtResource("5_8rfge")
+metadata/_custom_type_script = "uid://poxgkny4lixs"
+
+[sub_resource type="Resource" id="Resource_csljp"]
+script = ExtResource("6_a4q6r")
+action = SubResource("Resource_1h2ks")
+metadata/_custom_type_script = "uid://cm28cnngmxsbr"
+
+[sub_resource type="Resource" id="Resource_x3kkm"]
+script = ExtResource("8_jotv5")
+editor_bb = Dictionary[String, Variant]({})
+
+[sub_resource type="Resource" id="Resource_f56j2"]
+script = ExtResource("4_6blos")
+_text = "Ciciricki"
+_italic = true
+_color = Color(0.9372549, 0.5254902, 0.5254902, 1)
+_answers = Array[ExtResource("3_wjuf8")]([SubResource("Resource_tsap1"), SubResource("Resource_csljp")])
+bb_update = SubResource("Resource_x3kkm")
+metadata/_custom_type_script = "uid://bew0kola6bbvd"
+
+[sub_resource type="Resource" id="Resource_sa10y"]
+script = ExtResource("2_p1pcp")
+start_pages = Dictionary[int, ExtResource("4_6blos")]({
+0: SubResource("Resource_f56j2")
+})
+start_page = SubResource("Resource_f56j2")
+metadata/_custom_type_script = "uid://cpals1rp0pqky"
+
+[node name="EventsDispatcher" type="Control" unique_id=195482794]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_57by2")
+event = SubResource("Resource_sa10y")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=170175941]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2

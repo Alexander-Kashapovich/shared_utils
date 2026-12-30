@@ -1,0 +1,252 @@
+[gd_scene format=3 uid="uid://jvud1l0vc5bm"]
+
+[ext_resource type="Script" uid="uid://cbj8ubsdpr46w" path="res://addons/Link to guso_events/gui/event_handler.gd" id="1_3pjna"]
+[ext_resource type="Texture2D" uid="uid://b1ogr4o1p7ld7" path="res://addons/Link to guso_events/assets/guso_icons/diagram(5).svg" id="2_k7nwt"]
+[ext_resource type="Script" uid="uid://b2k4nkly0vpje" path="res://addons/Link to guso_events/gui/ans_block.gd" id="2_whlpv"]
+[ext_resource type="Script" uid="uid://ynitbep3x1l6" path="res://addons/Link to guso_events/gui/text_block.gd" id="3_xq12w"]
+[ext_resource type="Script" uid="uid://b5u0ol363p2vg" path="res://addons/Link to guso_events/gui/vis_button.gd" id="4_1k1mn"]
+[ext_resource type="Script" uid="uid://chonk0f64f8eg" path="res://addons/Link to guso_events/gui/visual_block.gd" id="4_lgbg6"]
+[ext_resource type="Shader" uid="uid://biu4cvivw7v3l" path="res://addons/Link to guso_events/assets/transition.gdshader" id="5_lgbg6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bvwin"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_u15qm"]
+width = 48
+height = 48
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_tnc7u"]
+shader = ExtResource("5_lgbg6")
+shader_parameter/value = 0.4245
+shader_parameter/noise = SubResource("NoiseTexture2D_u15qm")
+shader_parameter/noise_f = 0.9555
+
+[sub_resource type="Gradient" id="Gradient_bvwin"]
+offsets = PackedFloat32Array(0, 0.7718631, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 0.45627373, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_8swo2"]
+gradient = SubResource("Gradient_bvwin")
+fill_from = Vector2(0, 1)
+fill_to = Vector2(0, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aysyn"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(0.21950084, 0.21950108, 0.21950093, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.39607844, 0.1882353, 0.1882353, 1)
+corner_radius_top_left = 400
+corner_radius_top_right = 400
+corner_radius_bottom_right = 400
+corner_radius_bottom_left = 400
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o1net"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(0.51732385, 0.5495621, 0.6570062, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.39607844, 0.1882353, 0.1882353, 1)
+corner_radius_top_left = 400
+corner_radius_top_right = 400
+corner_radius_bottom_right = 400
+corner_radius_bottom_left = 400
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_inp7a"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(0.17657119, 0.11564348, 0.10918685, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.39607844, 0.1882353, 0.1882353, 1)
+corner_radius_top_left = 400
+corner_radius_top_right = 400
+corner_radius_bottom_right = 400
+corner_radius_bottom_left = 400
+anti_aliasing = false
+
+[node name="EventGUI" type="PanelContainer" unique_id=1080081443 node_paths=PackedStringArray("_vis_block", "_text_block", "_ans_block")]
+z_index = 5
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -666.6028
+offset_top = -415.5
+offset_right = 666.6028
+offset_bottom = 415.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_bvwin")
+script = ExtResource("1_3pjna")
+_vis_block = NodePath("1/1")
+_text_block = NodePath("1/1/Pic/1/Dialog")
+_ans_block = NodePath("1/1/Answers")
+_fallback_pic = ExtResource("2_k7nwt")
+
+[node name="1" type="MarginContainer" parent="." unique_id=438699101]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 32
+
+[node name="1" type="VBoxContainer" parent="1" unique_id=1252253560 node_paths=PackedStringArray("_pic")]
+layout_mode = 2
+theme_override_constants/separation = 24
+script = ExtResource("4_lgbg6")
+_pic = NodePath("Pic")
+
+[node name="Pic" type="TextureRect" parent="1/1" unique_id=789912068]
+material = SubResource("ShaderMaterial_tnc7u")
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+expand_mode = 3
+stretch_mode = 5
+
+[node name="1" type="HBoxContainer" parent="1/1/Pic" unique_id=1101463650]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -68.0
+grow_horizontal = 2
+grow_vertical = 0
+alignment = 2
+
+[node name="Dialog" type="RichTextLabel" parent="1/1/Pic/1" unique_id=1652972229]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 8
+size_flags_stretch_ratio = 0.25
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/normal_font_size = 24
+text = "asdadsasdasgfasjgasgasg asdasd asd asda sgasgasfas asd asd asdasd asfasdasdasdasdasdasfasfasf asdasdas asd asd asd asd as as das das das das das dasd asd as daq"
+fit_content = true
+script = ExtResource("3_xq12w")
+metadata/_edit_group_ = true
+
+[node name="Grad" type="TextureRect" parent="1/1/Pic/1/Dialog" unique_id=342192345]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_8swo2")
+
+[node name="VisButton" type="Button" parent="1/1/Pic/1" unique_id=540366469 node_paths=PackedStringArray("d")]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+toggle_mode = true
+button_pressed = true
+text = "Glaz
+Glaz"
+script = ExtResource("4_1k1mn")
+d = NodePath("../Dialog")
+
+[node name="Answers" type="HFlowContainer" parent="1/1" unique_id=111215197 node_paths=PackedStringArray("text", "_labels")]
+process_mode = 4
+layout_mode = 2
+size_flags_vertical = 4
+last_wrap_alignment = 1
+script = ExtResource("2_whlpv")
+text = NodePath("../Pic/1/Dialog")
+_labels = [NodePath("1"), NodePath("2"), NodePath("3"), NodePath("4"), NodePath("5"), NodePath("6")]
+_stylebox_default = SubResource("StyleBoxFlat_aysyn")
+_stylebox_hover = SubResource("StyleBoxFlat_o1net")
+_stylebox_unable = SubResource("StyleBoxFlat_inp7a")
+_unable_text_color = Color(0.6458518, 0.47461718, 0.47854733, 1)
+
+[node name="1" type="RichTextLabel" parent="1/1/Answers" unique_id=620907442]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+theme_override_font_sizes/normal_font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_aysyn")
+text = "1. ANSWE "
+fit_content = true
+autowrap_mode = 0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="2" type="RichTextLabel" parent="1/1/Answers" unique_id=18095602]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+theme_override_font_sizes/normal_font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_aysyn")
+text = "1. ANSWE sSSDASFPJAPFJsfsdf3222"
+fit_content = true
+autowrap_mode = 0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="3" type="RichTextLabel" parent="1/1/Answers" unique_id=235624402]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+theme_override_font_sizes/normal_font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_aysyn")
+text = "1. ANSWE sSSDASFPJAPFJ"
+fit_content = true
+autowrap_mode = 0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="4" type="RichTextLabel" parent="1/1/Answers" unique_id=1204996604]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+theme_override_font_sizes/normal_font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_aysyn")
+text = "1. ANSWE sSSDASFPJAPFJ"
+fit_content = true
+autowrap_mode = 0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="5" type="RichTextLabel" parent="1/1/Answers" unique_id=46291656]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+theme_override_font_sizes/normal_font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_aysyn")
+text = "1. ANSWE sSSDASFPJAPFJ"
+fit_content = true
+autowrap_mode = 0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="6" type="RichTextLabel" parent="1/1/Answers" unique_id=1479368307]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+theme_override_font_sizes/normal_font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_aysyn")
+text = "1. ANSWE sSSDASFPJAPFJ"
+fit_content = true
+autowrap_mode = 0
+horizontal_alignment = 1
+vertical_alignment = 1

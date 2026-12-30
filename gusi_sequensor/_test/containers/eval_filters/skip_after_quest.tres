@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="GusiSeqFilterRule" format=3 uid="uid://bua5f8g0mrdkn"]
+
+[ext_resource type="Script" uid="uid://bhvapfcusuow" path="res://addons/gusi_sequensor/rules/filter_rule.gd" id="1_msstv"]
+
+[resource]
+script = ExtResource("1_msstv")
+flag = "Quest"
+except = true
+length = 2
+metadata/_custom_type_script = "uid://bhvapfcusuow"

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="GusoPage" format=3 uid="uid://bntrcvi63o8lu"]
+
+[ext_resource type="Script" uid="uid://b02rtgaufo7ek" path="res://addons/Link to guso_events/answers/answer.gd" id="1_802ya"]
+[ext_resource type="Script" uid="uid://c5dq5r7hsclxt" path="res://addons/Link to guso_events/blackboard_items/bb.gd" id="2_jdvko"]
+[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="3_1p0yb"]
+
+[sub_resource type="Resource" id="Resource_sk3j4"]
+script = ExtResource("2_jdvko")
+editor_bb = Dictionary[String, Variant]({})
+
+[resource]
+script = ExtResource("3_1p0yb")
+_text = "Ya sral ebal"
+bb_update = SubResource("Resource_sk3j4")

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://os5egya33f1p"]
+
+[ext_resource type="Script" uid="uid://dsfgxlntqtcqq" path="res://addons/guso_tools/_test/test.gd" id="1_ksuuo"]
+[ext_resource type="PackedScene" uid="uid://qr1tw7wm7qm" path="res://rpg_frame/main.tscn" id="2_su6k8"]
+[ext_resource type="PackedScene" uid="uid://jvud1l0vc5bm" path="res://addons/guso_tools/_test/GUIExample.tscn" id="2_ud5jv"]
+
+[node name="Test" type="Node2D" unique_id=1683033358]
+script = ExtResource("1_ksuuo")
+event = "uid://bgbasywgjs1qu"
+s = ExtResource("2_su6k8")
+
+[node name="EventGUI" parent="." unique_id=889531268 instance=ExtResource("2_ud5jv")]
+offset_left = 231.0
+offset_top = 144.0
+offset_right = 1564.2056
+offset_bottom = 975.0

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="GusiSeqContainer" format=3 uid="uid://buxo2n80l0dbx"]
+
+[ext_resource type="Script" uid="uid://df7hcuunexm20" path="res://addons/gusi_sequensor/rules/eval_rule.gd" id="1_ek6xw"]
+[ext_resource type="Script" uid="uid://bhvapfcusuow" path="res://addons/gusi_sequensor/rules/filter_rule.gd" id="2_h77jd"]
+[ext_resource type="Resource" uid="uid://ro48ge2wxu4y" path="res://addons/guso_tools/_test/ResFolder/FQuest/S.tres" id="3_2rc8d"]
+[ext_resource type="Script" uid="uid://dm6pay3njdn3d" path="res://addons/gusi_sequensor/reqs/i_req.gd" id="4_c565b"]
+[ext_resource type="Script" uid="uid://dy1q75quqhs43" path="res://addons/gusi_sequensor/event_container.gd" id="5_xs2k2"]
+
+[resource]
+script = ExtResource("5_xs2k2")
+event = ExtResource("3_2rc8d")
+freq_rate = 0.2
+intencity = 0.5

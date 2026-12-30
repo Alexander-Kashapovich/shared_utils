@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="GusiSeqEvalRule" format=3 uid="uid://br8fe3nj2qy4w"]
+
+[ext_resource type="Script" uid="uid://df7hcuunexm20" path="res://addons/gusi_sequensor/rules/eval_rule.gd" id="1_p5bqv"]
+
+[resource]
+script = ExtResource("1_p5bqv")
+flag = "Fight"
+val = -0.5
+length = 2
+metadata/_custom_type_script = "uid://df7hcuunexm20"

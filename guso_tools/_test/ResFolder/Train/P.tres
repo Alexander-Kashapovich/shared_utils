@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="GusoPage" format=3 uid="uid://crg480t0u8svq"]
+
+[ext_resource type="Script" uid="uid://b02rtgaufo7ek" path="res://addons/Link to guso_events/answers/answer.gd" id="1_5ox2o"]
+[ext_resource type="Resource" uid="uid://de6b2cnnccwk1" path="res://addons/guso_tools/_test/ResFolder/Train/Train.tres" id="2_i1s2b"]
+[ext_resource type="Resource" uid="uid://og5jhrqctwrp" path="res://addons/guso_tools/_test/ResFolder/Train/Leave.tres" id="3_05elb"]
+[ext_resource type="Script" uid="uid://c5dq5r7hsclxt" path="res://addons/Link to guso_events/blackboard_items/bb.gd" id="4_qhuin"]
+[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="5_ujtky"]
+
+[sub_resource type="Resource" id="Resource_uucgu"]
+script = ExtResource("4_qhuin")
+editor_bb = Dictionary[String, Variant]({})
+
+[resource]
+script = ExtResource("5_ujtky")
+_text = "Find Station"
+_answers = Array[ExtResource("1_5ox2o")]([ExtResource("2_i1s2b"), ExtResource("3_05elb")])
+bb_update = SubResource("Resource_uucgu")

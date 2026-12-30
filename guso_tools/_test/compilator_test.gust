@@ -1,0 +1,36 @@
+Chain MainQuest Mandatory:
+	Cont First 0.2 0.2:
+		Event Fisting:
+			Page Cock 
+	Cont Second 0.1:
+		Event Sas:
+			Page Kek 
+	Cont Final:
+		Event EFinal:
+			Page Norm:
+				A Go 
+				A No 
+
+Chain FQuest Quest:
+	Cont QStart 0.2 0.5:
+		Event S:
+			MPage Cock "FirstPage,SecondPage,ThirdPage"
+	Cont QEnd:
+		Event Os:
+			Page Kek:
+				A Eda:
+					Page Ok
+				CA Sas
+
+Chain Train Random:
+	Cont R 0.2 0.2:
+		Event E:
+			Page P:
+				A Train
+				A Leave
+
+Chain Loot Random:
+	Cont R 0.2 0.15:
+		Event E:
+			Page S :
+				A Train

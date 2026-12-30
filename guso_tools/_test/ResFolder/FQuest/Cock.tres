@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="GusoMultiPage" format=3 uid="uid://tda77hyo5y3f"]
+
+[ext_resource type="Script" uid="uid://b02rtgaufo7ek" path="res://addons/Link to guso_events/answers/answer.gd" id="1_yktvj"]
+[ext_resource type="Script" uid="uid://c5dq5r7hsclxt" path="res://addons/Link to guso_events/blackboard_items/bb.gd" id="2_5jj0y"]
+[ext_resource type="Script" uid="uid://ck27evhq7l1pl" path="res://addons/Link to guso_events/page/event_multipage.gd" id="3_8jbfv"]
+
+[sub_resource type="Resource" id="Resource_bwafk"]
+script = ExtResource("2_5jj0y")
+editor_bb = Dictionary[String, Variant]({})
+
+[resource]
+script = ExtResource("3_8jbfv")
+_textes = PackedStringArray("Text")
+bb_update = SubResource("Resource_bwafk")

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="GusoPage" format=3 uid="uid://bxu68c45jbk8q"]
+
+[ext_resource type="Script" uid="uid://b02rtgaufo7ek" path="res://addons/Link to guso_events/answers/answer.gd" id="1_s4043"]
+[ext_resource type="Resource" uid="uid://uf1dt3omsclq" path="res://addons/guso_tools/_test/ResFolder/FQuest/Eda.tres" id="2_x6ls2"]
+[ext_resource type="Resource" uid="uid://cd4q6bytrali0" path="res://addons/guso_tools/_test/ResFolder/FQuest/Sas.tres" id="3_8oroe"]
+[ext_resource type="Script" uid="uid://c5dq5r7hsclxt" path="res://addons/Link to guso_events/blackboard_items/bb.gd" id="4_4quka"]
+[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="5_nl2ph"]
+
+[sub_resource type="Resource" id="Resource_ua5aq"]
+script = ExtResource("4_4quka")
+editor_bb = Dictionary[String, Variant]({})
+
+[resource]
+script = ExtResource("5_nl2ph")
+_text = "Etsoos"
+_answers = Array[ExtResource("1_s4043")]([ExtResource("2_x6ls2"), ExtResource("3_8oroe")])
+bb_update = SubResource("Resource_ua5aq")
