@@ -21,3 +21,6 @@ func with_target(t:DiaUnitAdapt) -> DiaExecCtx:
 
 func get_start_cast() -> Vector2:return _start
 func get_start_aim() -> Vector2:return _aim
+
+func dia_get_caster() -> DiaUnitAdapt:return _c
+func dia_get_target() -> DiaUnitAdapt:return _t

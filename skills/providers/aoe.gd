@@ -11,7 +11,6 @@ func _apply_to_target(ctx:DiaExecCtx) -> void:
 		var new_ctx := ctx.with_target(t)
 		for e:DiaSkillEffect in target_effects:
 			e.execute(new_ctx)
-		_next(new_ctx)
 
 	#land's burn, spawn, etc
 	for e:DiaSkillEffect in place_effects:

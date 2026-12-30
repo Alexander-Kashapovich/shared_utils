@@ -1,6 +1,7 @@
 @tool
 extends Resource
 class_name Tensor3f
+##Cube
 
 @export var nom:String = "FORGOT"
 

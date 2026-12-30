@@ -16,7 +16,7 @@ func _ready() -> void:
 func start(c:DiaExecCtx) -> void:
 	ctx = c
 	assert(ctx)
-	c.target.died.connect(on_target_died,CONNECT_ONE_SHOT)
+	c.dia_get_target().died.connect(on_target_died,CONNECT_ONE_SHOT)
 	
 	var v0 = c.get_start_cast()
 	var v2 = c.get_start_aim()
@@ -37,7 +37,7 @@ func _physics_process(delta: float) -> void:
 		finish()
 		return
 	
-	curve.upd_target(ctx.target.get_current_apply_point())
+	curve.upd_target(ctx.dia_get_target().get_current_apply_point())
 	
 	var next := curve.sample_quad_castel(_acc/time)
 	rotation = (next - global_position).angle()

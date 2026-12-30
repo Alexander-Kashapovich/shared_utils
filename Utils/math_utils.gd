@@ -73,24 +73,3 @@ static func argmax(dict:Dictionary) -> Variant:
 			best_val = val
 			best_key = key
 	return best_key
-
-static func create_curve(
-		from:Vector2,to:Vector2,
-		h:float,count:int
-		) -> PackedVector2Array:
-	var res:PackedVector2Array
-	
-	var vec = to - from
-	var dir = vec.normalized()
-	var mid = from + vec * 0.5
-	var perp_dir = Vector2(dir.y,-dir.x)
-	var m = mid + perp_dir * h
-	
-	res.append(from)
-	for i in count - 2:
-		var t:float = float(i + 1) / count
-		var a := from.lerp(m, t)
-		var b := m.lerp(to, t)
-		res.append(a.lerp(b,t))
-	res.append(to)
-	return res

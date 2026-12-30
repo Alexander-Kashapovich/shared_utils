@@ -4,10 +4,8 @@
 [ext_resource type="Script" uid="uid://7rnbjpjr2r11" path="res://addons/Link to Dia/_test/1d/main.gd" id="1_xik7a"]
 [ext_resource type="Script" uid="uid://igl5wr5jn8qh" path="res://addons/Link to Dia/main_reses/skill.gd" id="2_4rf0u"]
 [ext_resource type="Script" uid="uid://bj21psbem1ybr" path="res://addons/Link to Dia/_test/1d/adapter.gd" id="2_mjxqg"]
-[ext_resource type="Script" uid="uid://ca5ghqgonmul7" path="res://addons/Link to Dia/test_cast/test_cast_evaluator.gd" id="3_6vykl"]
 [ext_resource type="Script" uid="uid://drpew7sr0i7k7" path="res://addons/Link to Dia/unit_modules/spells_handler.gd" id="3_6y2f5"]
 [ext_resource type="Script" uid="uid://dtdiclixvi8dy" path="res://addons/Link to unit_property/unit_property.gd" id="3_o0usb"]
-[ext_resource type="Script" uid="uid://bgcv7pwtk4r1w" path="res://addons/Link to Dia/test_cast/test_cast_selector.gd" id="4_kuud1"]
 [ext_resource type="Script" uid="uid://bu4k5ei0tui8f" path="res://addons/Link to unit_property/gui/property_label.gd" id="6_ray87"]
 
 [sub_resource type="Resource" id="Resource_4rf0u"]
@@ -26,10 +24,10 @@ t = NodePath("Actor2")
 skills = Array[ExtResource("2_4rf0u")]([SubResource("Resource_4rf0u")])
 
 [node name="Actor" type="ColorRect" parent="." unique_id=1974456913]
-offset_left = 201.0
-offset_top = 294.0
-offset_right = 241.0
-offset_bottom = 334.0
+offset_left = 669.0
+offset_top = 309.0
+offset_right = 709.0
+offset_bottom = 349.0
 color = Color(1, 0.22352941, 0.25882354, 1)
 script = ExtResource("1_gn28r")
 hp = SubResource("Resource_dih6p")
@@ -59,10 +57,10 @@ offset_bottom = 23.0
 text = "asd"
 
 [node name="Actor2" type="ColorRect" parent="." unique_id=1856381278]
-offset_left = 760.0
-offset_top = 316.0
-offset_right = 800.0
-offset_bottom = 356.0
+offset_left = 1170.0
+offset_top = 308.0
+offset_right = 1210.0
+offset_bottom = 348.0
 color = Color(0.23529412, 1, 1, 1)
 script = ExtResource("1_gn28r")
 hp = SubResource("Resource_dih6p")
@@ -83,14 +81,17 @@ offset_right = 33.0
 offset_bottom = -15.0
 script = ExtResource("6_ray87")
 label = NodePath("Label")
+_cur = 0.0285
+sas = 0.0285
 metadata/_custom_type_script = "uid://bu4k5ei0tui8f"
 
 [node name="Label" type="Label" parent="Actor2/UnitPropertyLabel" unique_id=1862498418]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 23.0
-text = "0 / 0  -9223372036854775808%"
+text = "0 / 10
+0%"
 
 [node name="Logger" type="RichTextLabel" parent="." unique_id=2041401302]
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 523.0
+offset_bottom = 699.0

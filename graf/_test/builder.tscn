@@ -12,12 +12,8 @@
 [ext_resource type="Script" uid="uid://c33fcd2v6he7" path="res://addons/Link to graf/_test/pts_drawer.gd" id="8_a7lr7"]
 [ext_resource type="Script" uid="uid://tw2tolhfrku0" path="res://addons/Link to graf/_test/graf_drawer.gd" id="9_faxtt"]
 
-[sub_resource type="Resource" id="Resource_jyove"]
+[sub_resource type="Resource" id="Resource_etjrj"]
 script = ExtResource("5_rxo1j")
-type = 2
-dist_type = 1
-sectors = 2
-per_sector_max = 2
 metadata/_custom_type_script = "uid://cr5se22ag84w4"
 
 [sub_resource type="Resource" id="Resource_cdecu"]
@@ -50,18 +46,17 @@ metadata/_custom_type_script = "uid://c620cs6iexafc"
 script = ExtResource("8_3schu")
 sampler = SubResource("Resource_c0s3n")
 pts_ppsors = Array[ExtResource("4_st3q3")]([SubResource("Resource_42e67")])
-creator = SubResource("Resource_jyove")
+creator = SubResource("Resource_etjrj")
 graf_ppsors = Array[ExtResource("7_iiet6")]([SubResource("Resource_cdecu"), SubResource("Resource_rn864")])
 metadata/_custom_type_script = "uid://cwk3o4pibpyeu"
 
 [node name="GrafBuilder" type="Node2D" unique_id=1192353020]
 script = ExtResource("1_rxo1j")
-is_pts_process_only = true
 data = SubResource("Resource_tem7a")
 
 [node name="PtsDrawer" type="Node2D" parent="." unique_id=686200976]
+visible = false
 script = ExtResource("8_a7lr7")
 
 [node name="GrafDrawer" type="Node2D" parent="." unique_id=361060015]
-visible = false
 script = ExtResource("9_faxtt")

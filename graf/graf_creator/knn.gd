@@ -27,8 +27,8 @@ enum DistType
 @export var manhattan_strict:float = 3.0
 @export var r_threshold:float = 200
 
-@export_range(1,24,1) var sectors:int = 1
-@export var per_sector_max:int = 1
+@export_range(1,24,1) var sectors:int = 2
+@export var per_sector_max:int = 2
 
 func _create(pts:PackedVector2Array,graf:Graf) -> void:
 	assert(pts.size() > knn,"NEIGBOR CREATOR TOO SMALL")
@@ -105,7 +105,7 @@ func _calc_dists(pts:PackedVector2Array) -> Dictionary[int,PackedInt32Array]:
 			for di in per_sector_max:
 				var oth:float = dists[di]
 				if dist < oth:
-					for idi in range(per_sector_max - 1,di):
+					for idi in range(per_sector_max - 1,di,-1):
 						dists[idi] = dists[idi - 1]
 						idx[idi] = idx[idi - 1]
 					dists[di] = dist

@@ -1,6 +1,6 @@
-[gd_scene load_steps=5 format=3 uid="uid://dl5xdjq18plas"]
+[gd_scene format=3 uid="uid://dl5xdjq18plas"]
 
-[ext_resource type="Script" uid="uid://cn1nx6878lxgf" path="res://addons/Link to skills/_test/assets/fxs/particle_fx_effect.gd" id="1_eo4h6"]
+[ext_resource type="Script" uid="uid://cn1nx6878lxgf" path="res://addons/Link to Dia/_test/assets/fxs/particle_fx_effect.gd" id="1_eo4h6"]
 
 [sub_resource type="Curve" id="Curve_abje0"]
 _limits = [0.0, 100.0, 0.0, 1.0]
@@ -14,10 +14,10 @@ point_count = 2
 [sub_resource type="Gradient" id="Gradient_ng4bv"]
 colors = PackedColorArray(0.5990726, 0, 0, 1, 1, 1, 0.76862746, 1)
 
-[node name="Boom" type="Node2D"]
+[node name="Boom" type="Node2D" unique_id=30084572]
 script = ExtResource("1_eo4h6")
 
-[node name="CPUParticles2D" type="CPUParticles2D" parent="."]
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=1854458372]
 position = Vector2(-2, -27)
 emitting = false
 amount = 256

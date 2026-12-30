@@ -7,6 +7,6 @@ class_name DiaProjectileProvider
 
 func start(c:DiaExecCtx) -> void:
 	var inst:DiaProjectile = skill_scene.instantiate()
-	c.target.get_fx_root().add_sibling(inst)
+	c.dia_get_target().get_fx_root().add_sibling(inst)
 	inst.target_reached.connect(_apply_to_target)
 	inst.start(c)

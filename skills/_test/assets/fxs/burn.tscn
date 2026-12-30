@@ -1,6 +1,6 @@
-[gd_scene load_steps=9 format=3 uid="uid://c3wpqnei5b8gp"]
+[gd_scene format=3 uid="uid://c3wpqnei5b8gp"]
 
-[ext_resource type="Script" uid="uid://cah7kyilhoq3q" path="res://addons/Link to skills/_test/assets/fxs/burn.gd" id="1_qq2dx"]
+[ext_resource type="Script" uid="uid://cah7kyilhoq3q" path="res://addons/Link to Dia/_test/assets/fxs/burn.gd" id="1_qq2dx"]
 
 [sub_resource type="Gradient" id="Gradient_8llh1"]
 offsets = PackedFloat32Array(0, 0.35449734, 0.66137564, 1)
@@ -41,11 +41,11 @@ initial_velocity_max = 303.27
 scale_curve = SubResource("CurveTexture_n4g43")
 color_ramp = SubResource("GradientTexture1D_ep0g6")
 
-[node name="Burn" type="Node2D"]
+[node name="Burn" type="Node2D" unique_id=1538556323]
 script = ExtResource("1_qq2dx")
 time = 0.2
 
-[node name="GPUParticles2D" type="GPUParticles2D" parent="."]
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=435765439]
 amount = 64
 texture = SubResource("GradientTexture2D_n4g43")
 lifetime = 0.14

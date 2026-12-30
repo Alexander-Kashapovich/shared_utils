@@ -16,8 +16,5 @@ func _input(event: InputEvent) -> void:
 func click(i:int) -> void:
 	if i < skills.size():
 		var s := skills[i]
-		var ctx := DiaExecCtx.new()
-		if t.dia_adapter.is_alive():
-			ctx.setup(p.dia_adapter,t.dia_adapter,get_global_mouse_position())
-			s.execute(ctx)
+		var ctx := DiaExecCtx.new(p.adapter,t.adapter,get_global_mouse_position())
 		logger.append_text("%s executed\n" % s.nom)

@@ -1,6 +1,6 @@
-[gd_scene load_steps=4 format=3 uid="uid://qfax3quedeg8"]
+[gd_scene format=3 uid="uid://qfax3quedeg8"]
 
-[ext_resource type="Script" uid="uid://cn1nx6878lxgf" path="res://addons/Link to skills/_test/assets/fxs/particle_fx_effect.gd" id="1_6jh6w"]
+[ext_resource type="Script" uid="uid://cn1nx6878lxgf" path="res://addons/Link to Dia/_test/assets/fxs/particle_fx_effect.gd" id="1_6jh6w"]
 
 [sub_resource type="Curve" id="Curve_s7dy4"]
 _data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0.29014987), 0.0, 0.0, 0, 0]
@@ -9,13 +9,12 @@ point_count = 2
 [sub_resource type="Gradient" id="Gradient_x43pj"]
 colors = PackedColorArray(1, 1, 1, 1, 0.99075764, 0.053834066, 0.32784614, 0.05490196)
 
-[node name="HealFx" type="Node2D"]
+[node name="HealFx" type="Node2D" unique_id=1745488203]
 script = ExtResource("1_6jh6w")
 
-[node name="CPUParticles2D" type="CPUParticles2D" parent="."]
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=554920272]
 emitting = false
 amount = 64
-lifetime = 0.4
 one_shot = true
 lifetime_randomness = 0.67
 emission_shape = 3
