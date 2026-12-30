@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://cqsrx7pa0monc"]
+
+[ext_resource type="Script" uid="uid://b17byx8cj0cnj" path="res://addons/Link to graf/_test/dbg_builder.gd" id="1_rxo1j"]
+[ext_resource type="Script" uid="uid://c620cs6iexafc" path="res://addons/Link to graf/samplers/grid_sampler.gd" id="2_st3q3"]
+[ext_resource type="Script" uid="uid://dx7jnn0obaqv7" path="res://addons/Link to graf/pts_postprocessors/pts_ppsor.gd" id="4_st3q3"]
+[ext_resource type="Script" uid="uid://cjgea7dybs7q8" path="res://addons/Link to graf/pts_postprocessors/rect_cut.gd" id="5_j2xgw"]
+[ext_resource type="Script" uid="uid://s4ncchx5nv3a" path="res://addons/Link to graf/graf_postprocessors/island_select/select_island.gd" id="5_o4m8d"]
+[ext_resource type="Script" uid="uid://cr5se22ag84w4" path="res://addons/Link to graf/graf_creator/knn.gd" id="5_rxo1j"]
+[ext_resource type="Script" uid="uid://cose26tb7nxwb" path="res://addons/Link to graf/graf_postprocessors/evaluators/stranger.gd" id="7_d7vsj"]
+[ext_resource type="Script" uid="uid://dnr360qxy33i7" path="res://addons/Link to graf/graf_postprocessors/graf_ppsor.gd" id="7_iiet6"]
+[ext_resource type="Script" uid="uid://cwk3o4pibpyeu" path="res://addons/Link to graf/build_data.gd" id="8_3schu"]
+[ext_resource type="Script" uid="uid://c33fcd2v6he7" path="res://addons/Link to graf/_test/pts_drawer.gd" id="8_a7lr7"]
+[ext_resource type="Script" uid="uid://tw2tolhfrku0" path="res://addons/Link to graf/_test/graf_drawer.gd" id="9_faxtt"]
+
+[sub_resource type="Resource" id="Resource_jyove"]
+script = ExtResource("5_rxo1j")
+type = 2
+dist_type = 1
+sectors = 2
+per_sector_max = 2
+metadata/_custom_type_script = "uid://cr5se22ag84w4"
+
+[sub_resource type="Resource" id="Resource_cdecu"]
+script = ExtResource("7_d7vsj")
+metadata/_custom_type_script = "uid://cose26tb7nxwb"
+
+[sub_resource type="Resource" id="Resource_rn864"]
+script = ExtResource("5_o4m8d")
+metadata/_custom_type_script = "uid://s4ncchx5nv3a"
+
+[sub_resource type="Resource" id="Resource_42e67"]
+script = ExtResource("5_j2xgw")
+LT = Vector2(50, 50)
+RT = Vector2(750, 550)
+size = Vector2(800, 600)
+margin = 50.0
+metadata/_custom_type_script = "uid://cjgea7dybs7q8"
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_y57g7"]
+frequency = 0.022
+
+[sub_resource type="Resource" id="Resource_c0s3n"]
+script = ExtResource("2_st3q3")
+step = 60.0
+jitter = SubResource("FastNoiseLite_y57g7")
+jitter_step = 40.0
+metadata/_custom_type_script = "uid://c620cs6iexafc"
+
+[sub_resource type="Resource" id="Resource_tem7a"]
+script = ExtResource("8_3schu")
+sampler = SubResource("Resource_c0s3n")
+pts_ppsors = Array[ExtResource("4_st3q3")]([SubResource("Resource_42e67")])
+creator = SubResource("Resource_jyove")
+graf_ppsors = Array[ExtResource("7_iiet6")]([SubResource("Resource_cdecu"), SubResource("Resource_rn864")])
+metadata/_custom_type_script = "uid://cwk3o4pibpyeu"
+
+[node name="GrafBuilder" type="Node2D" unique_id=1192353020]
+script = ExtResource("1_rxo1j")
+is_pts_process_only = true
+data = SubResource("Resource_tem7a")
+
+[node name="PtsDrawer" type="Node2D" parent="." unique_id=686200976]
+script = ExtResource("8_a7lr7")
+
+[node name="GrafDrawer" type="Node2D" parent="." unique_id=361060015]
+visible = false
+script = ExtResource("9_faxtt")

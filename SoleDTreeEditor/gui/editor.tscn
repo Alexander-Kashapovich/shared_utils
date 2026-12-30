@@ -1,0 +1,46 @@
+[gd_scene load_steps=5 format=3 uid="uid://dxmfn04nrkdn"]
+
+[ext_resource type="Script" uid="uid://77lwawm6j6m1" path="res://addons/SoleDTreeEditor/gui/editor.gd" id="1_or8x8"]
+[ext_resource type="Script" uid="uid://bnq1n0yqopn2i" path="res://addons/SoleDTreeEditor/gui/inspector.gd" id="2_dfxd8"]
+[ext_resource type="Script" uid="uid://dbmw8xnirprel" path="res://addons/SoleDTreeEditor/gui/graph.gd" id="3_dfxd8"]
+[ext_resource type="PackedScene" uid="uid://js18l0fjwjg" path="res://addons/SoleDTreeEditor/gui/graph_node.tscn" id="4_dfxd8"]
+
+[node name="Editor" type="HSplitContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_or8x8")
+
+[node name="Inspector" type="PanelContainer" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+script = ExtResource("2_dfxd8")
+
+[node name="1" type="VBoxContainer" parent="Inspector"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Picker" type="EditorResourcePicker" parent="Inspector/1"]
+layout_mode = 2
+base_type = "SoleDesicionTree"
+
+[node name="MakeRoot" type="Button" parent="Inspector/1"]
+layout_mode = 2
+focus_mode = 0
+text = "Make root"
+
+[node name="Inspector" type="EditorInspector" parent="Inspector/1"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Graph" type="GraphEdit" parent="." node_paths=PackedStringArray("main")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 4.0
+script = ExtResource("3_dfxd8")
+node_scene = ExtResource("4_dfxd8")
+main = NodePath("..")

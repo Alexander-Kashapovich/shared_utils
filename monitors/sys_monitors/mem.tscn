@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://ie8fpsrjlty4"]
+
+[ext_resource type="Script" uid="uid://cmnlq63da1xkt" path="res://addons/Link to monitors/sys_monitors/mem.gd" id="1_jaigv"]
+
+[node name="Mem" type="Node2D" unique_id=1733118014]
+script = ExtResource("1_jaigv")
+
+[node name="Timer" type="Timer" parent="." unique_id=879654552]
+wait_time = 30.0

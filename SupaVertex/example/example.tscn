@@ -1,0 +1,70 @@
+[gd_scene load_steps=10 format=4 uid="uid://djkqfp8675n4d"]
+
+[ext_resource type="Texture2D" uid="uid://r7v7tid8otgi" path="res://assets/event_assets/lose.png" id="1_q8ol8"]
+[ext_resource type="Script" uid="uid://d0kccrhhctv3d" path="res://addons/SupaVertex/src/supa_vertexes.gd" id="2_d7wso"]
+[ext_resource type="Shader" uid="uid://ci3fro6yihcx2" path="res://addons/SupaVertex/example/fiber.gdshader" id="3_q02rw"]
+[ext_resource type="Texture2D" uid="uid://bbnh6boctiscu" path="res://assets/ground-1.jpg" id="4_wbmib"]
+[ext_resource type="Texture2D" uid="uid://dda4r8p32ugn7" path="res://assets/grass-4.jpg" id="5_ap8q3"]
+[ext_resource type="Script" uid="uid://bt6wpw1ranlag" path="res://addons/SupaVertex/example/fiber.gd" id="6_ap8q3"]
+
+[sub_resource type="GDScript" id="GDScript_k3w4g"]
+script/source = "@tool
+extends Label
+
+
+func _process(delta: float) -> void:
+	text = str(Performance.get_monitor(Performance.TIME_PROCESS)*1000).pad_decimals(4)
+"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_i4kl0"]
+shader = ExtResource("3_q02rw")
+shader_parameter/tex_front = ExtResource("5_ap8q3")
+shader_parameter/tex_back = ExtResource("4_wbmib")
+shader_parameter/flip_uv_on_back = true
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ap8q3"]
+_surfaces = [{
+"aabb": AABB(0, -25, 0, 200, 50, 1e-05),
+"attribute_data": PackedByteArray("AAAAAAAAAAAAAIA+AAAAAAAAgD4AAIA/AAAAAAAAAAAAAIA+AACAPwAAAAAAAIA/AACAPgAAAAAAAAA/AAAAAAAAAD8AAIA/AACAPgAAAAAAAAA/AACAPwAAgD4AAIA/AAAAPwAAAAAAAEA/AAAAAAAAQD8AAIA/AAAAPwAAAAAAAEA/AACAPwAAAD8AAIA/AABAPwAAAAAAAIA/AAAAAAAAgD8AAIA/AABAPwAAAAAAAIA/AACAPwAAQD8AAIA/"),
+"format": 34359738385,
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAAAAyMFGtiO/AABIQgAAyMEAAAAAAABIQgAAyEEAAAAAAAAAAAAAyMEAAAAAAABIQgAAcEEAAAAAAADIQQAAyEEAAAAAAABIQgAAyMEAAAAAAADIQgAAyMEAAAAAAADIQgAAyEEAAAAAAABIQgAAyMEAAAAAAADIQgAAyEEAAAAAAABIQgAAyEEAAAAAAADIQgAAyMEAAAAAAAAWQwAAyMEAAAAAAAAWQwAAyEEAAAAAAADIQgAAyMEAAAAAAAAWQwAAyEEAAAAAAADIQgAAyEEAAAAAAAAWQwAAyMEAAAAAAABIQwAAyMEAAAAAAABIQwAAyEEAAAAAAAAWQwAAyMEAAAAAAABIQwAAyEEAAAAAAAAWQwAAyEEAAAAA")
+}]
+
+[node name="Node" type="Node"]
+
+[node name="RenderTime" type="Label" parent="."]
+offset_left = 607.0
+offset_top = 59.0
+offset_right = 667.0
+offset_bottom = 82.0
+text = "7.3290"
+script = SubResource("GDScript_k3w4g")
+
+[node name="Example" type="Polygon2D" parent="." node_paths=PackedStringArray("morphers", "supabons")]
+texture = ExtResource("1_q8ol8")
+polygon = PackedVector2Array(0, 452, 596, 452, 596, 0, 0, 2.727274, -45.914703, 57.481003, 26.637537, 89.649506, 0, 180, 0, 270, 0, 360, 0, 450, 93.50494, 7.009878, 90, 90, 90, 180, 90, 270, 90, 360, 90, 450, 180, 0, 180, 90, 180, 180, 180, 270, 180, 360, 180, 450, 270, 0, 270, 90, 270, 180, 270, 270, 270, 360, 270, 450, 360, 0, 360, 90, 360, 180, 360, 270, 360, 360, 360, 450, 450, 0, 450, 90, 450, 180, 450, 270, 450, 360, 450, 450, 540, 0, 540, 90, 540, 180, 540, 270, 540, 360, 540, 450)
+uv = PackedVector2Array(0, 452, 596, 452, 596, 0, 0, 0, 0, 0, 0, 90, 0, 180, 0, 270, 0, 360, 0, 450, 90, 0, 90, 90, 90, 180, 90, 270, 90, 360, 90, 450, 180, 0, 180, 90, 180, 180, 180, 270, 180, 360, 180, 450, 270, 0, 270, 90, 270, 180, 270, 270, 270, 360, 270, 450, 360, 0, 360, 90, 360, 180, 360, 270, 360, 360, 360, 450, 450, 0, 450, 90, 450, 180, 450, 270, 450, 360, 450, 450, 540, 0, 540, 90, 540, 180, 540, 270, 540, 360, 540, 450)
+polygons = [[3, 5, 10], [5, 6, 11], [5, 10, 11], [6, 7, 12], [6, 11, 12], [7, 8, 13], [7, 12, 13], [8, 9, 14], [8, 13, 14], [0, 9, 15], [9, 14, 15], [10, 11, 16], [11, 12, 17], [11, 16, 17], [12, 13, 18], [12, 17, 18], [13, 14, 19], [13, 18, 19], [14, 15, 20], [14, 19, 20], [15, 20, 21], [0, 15, 21], [16, 17, 22], [17, 18, 23], [17, 22, 23], [18, 19, 24], [18, 23, 24], [19, 20, 25], [19, 24, 25], [20, 21, 26], [20, 25, 26], [21, 26, 27], [22, 23, 28], [23, 24, 29], [23, 28, 29], [24, 25, 30], [24, 29, 30], [25, 26, 31], [25, 30, 31], [26, 27, 32], [26, 31, 32], [27, 32, 33], [28, 29, 34], [29, 30, 35], [29, 34, 35], [30, 31, 36], [30, 35, 36], [31, 32, 37], [31, 36, 37], [32, 37, 38], [32, 33, 38], [33, 38, 39], [34, 35, 40], [35, 40, 41], [2, 40, 41], [35, 36, 41], [2, 41, 42], [36, 37, 42], [36, 41, 42], [1, 2, 43], [2, 42, 43], [37, 42, 43], [37, 38, 43], [38, 43, 44], [1, 43, 44], [38, 39, 44], [1, 39, 45], [39, 44, 45], [1, 44, 45]]
+internal_vertex_count = 42
+script = ExtResource("2_d7wso")
+step = 90
+rest_polygon = PackedVector2Array(0, 452, 596, 452, 596, 0, 0, 0, 0, 0, 0, 90, 0, 180, 0, 270, 0, 360, 0, 450, 90, 0, 90, 90, 90, 180, 90, 270, 90, 360, 90, 450, 180, 0, 180, 90, 180, 180, 180, 270, 180, 360, 180, 450, 270, 0, 270, 90, 270, 180, 270, 270, 270, 360, 270, 450, 360, 0, 360, 90, 360, 180, 360, 270, 360, 360, 360, 450, 450, 0, 450, 90, 450, 180, 450, 270, 450, 360, 450, 450, 540, 0, 540, 90, 540, 180, 540, 270, 540, 360, 540, 450)
+morph_polygon = PackedVector2Array(0, 452, 596, 452, 596, 0, 0, 0, 0, 0, 0, 90, 0, 180, 0, 270, 0, 360, 0, 450, 90, 0, 90, 90, 90, 180, 90, 270, 90, 360, 90, 450, 180, 0, 180, 90, 180, 180, 180, 270, 180, 360, 180, 450, 270, 0, 270, 90, 270, 180, 270, 270, 270, 360, 270, 450, 360, 0, 360, 90, 360, 180, 360, 270, 360, 360, 360, 450, 450, 0, 450, 90, 450, 180, 450, 270, 450, 360, 450, 450, 540, 0, 540, 90, 540, 180, 540, 270, 540, 360, 540, 450)
+morphers = [NodePath("@Area2D@52357"), NodePath("@Area2D@52359"), NodePath("@Area2D@52361"), NodePath("@Area2D@52363"), NodePath("@Area2D@52365"), NodePath("@Area2D@52367"), NodePath("@Area2D@52369"), NodePath("@Area2D@52371"), NodePath("@Area2D@52373"), NodePath("@Area2D@52375"), NodePath("@Area2D@52377"), NodePath("@Area2D@52379"), NodePath("@Area2D@52381"), NodePath("@Area2D@52383"), NodePath("@Area2D@52385"), NodePath("@Area2D@52387"), NodePath("@Area2D@52389"), NodePath("@Area2D@52391"), NodePath("@Area2D@52393"), NodePath("@Area2D@52395"), NodePath("@Area2D@52397"), NodePath("@Area2D@52399"), NodePath("@Area2D@52401"), NodePath("@Area2D@52403"), NodePath("@Area2D@52405"), NodePath("@Area2D@52407"), NodePath("@Area2D@52409"), NodePath("@Area2D@52411"), NodePath("@Area2D@52413"), NodePath("@Area2D@52415"), NodePath("@Area2D@52417"), NodePath("@Area2D@52419"), NodePath("@Area2D@52421"), NodePath("@Area2D@52423"), NodePath("@Area2D@52425"), NodePath("@Area2D@52427"), NodePath("@Area2D@52429"), NodePath("@Area2D@52431"), NodePath("@Area2D@52433"), NodePath("@Area2D@52435"), NodePath("@Area2D@52437"), NodePath("@Area2D@52439"), NodePath("@Area2D@52441"), NodePath("@Area2D@52443"), NodePath("@Area2D@52445"), NodePath("@Area2D@52447")]
+skeleton_enabled = false
+supabons = [null, null, null, null]
+metadata/_custom_type_script = "uid://d0kccrhhctv3d"
+metadata/_edit_vertical_guides_ = [-154.0]
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="."]
+material = SubResource("ShaderMaterial_i4kl0")
+position = Vector2(-694, 270)
+mesh = SubResource("ArrayMesh_ap8q3")
+script = ExtResource("6_ap8q3")
+segments = 4
+width = 50.0
+height = 50.0
+verts = PackedVector3Array(0, -25, 0, 50, -25, 0, 50, 25, 0, 0, -25, 0, 50, 15, 0, 25, 25, 0, 50, -25, 0, 100, -25, 0, 100, 25, 0, 50, -25, 0, 100, 25, 0, 50, 25, 0, 100, -25, 0, 150, -25, 0, 150, 25, 0, 100, -25, 0, 150, 25, 0, 100, 25, 0, 150, -25, 0, 200, -25, 0, 200, 25, 0, 150, -25, 0, 200, 25, 0, 150, 25, 0)

@@ -1,0 +1,73 @@
+[gd_scene load_steps=2 format=3 uid="uid://dsohp8dyryit5"]
+
+[ext_resource type="Script" uid="uid://bl0jjdnvknco" path="res://addons/monitors/monitors.gd" id="1_rafa2"]
+
+[node name="DBG" type="PanelContainer"]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_rafa2")
+
+[node name="1" type="HSplitContainer" parent="."]
+layout_mode = 2
+
+[node name="1" type="VBoxContainer" parent="1"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="1/1"]
+layout_mode = 2
+text = "FPS"
+
+[node name="Label2" type="Label" parent="1/1"]
+layout_mode = 2
+text = "DRAW_CALLS"
+
+[node name="Label3" type="Label" parent="1/1"]
+layout_mode = 2
+text = "MEM"
+
+[node name="Label7" type="Label" parent="1/1"]
+layout_mode = 2
+text = "OBJS"
+
+[node name="Label4" type="Label" parent="1/1"]
+layout_mode = 2
+text = "PROCESS"
+
+[node name="Label6" type="Label" parent="1/1"]
+layout_mode = 2
+text = "PHYS"
+
+[node name="Label8" type="Label" parent="1/1"]
+layout_mode = 2
+text = "NAV"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="1"]
+layout_mode = 2
+
+[node name="FPS" type="Label" parent="1/VBoxContainer2"]
+layout_mode = 2
+text = "FPS"
+
+[node name="DRAW" type="Label" parent="1/VBoxContainer2"]
+layout_mode = 2
+text = "DRAW_CALLS"
+
+[node name="MEM" type="Label" parent="1/VBoxContainer2"]
+layout_mode = 2
+text = "MEM"
+
+[node name="OBJS" type="Label" parent="1/VBoxContainer2"]
+layout_mode = 2
+text = "MEM"
+
+[node name="PROC" type="Label" parent="1/VBoxContainer2"]
+layout_mode = 2
+text = "PROCESS"
+
+[node name="PHYS" type="Label" parent="1/VBoxContainer2"]
+layout_mode = 2
+text = "FPS"
+
+[node name="NAV" type="Label" parent="1/VBoxContainer2"]
+layout_mode = 2
+text = "NAV"

@@ -1,0 +1,15 @@
+
+----Create Caster and Target
+Create Node (Actor)
+Implement DiaUnitAdapt as child of Actor
+*Optional - (CD)    Add DiaSkillHandler(Timer)
+*Optional - (BUFFS) Add BuffHandler(Timer)
+*Optional - (AOE)   Physic tricks - Add DiaCollider
+
+----Cast
+Instantiate ExecCtx and setup it by Caster and Target
+Skill.execute(ctx)
+
+----Skill
+Create Skill. Add Provider. Add effects.
+*Optional - (AI) - Add Selectors, Evaluators, Metadata

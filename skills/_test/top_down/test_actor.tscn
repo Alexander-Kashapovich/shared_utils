@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://brth0smnoqljq"]
+
+[ext_resource type="Script" uid="uid://ia7g7iwbj562" path="res://addons/Link to Dia/_test/top_down/actor.gd" id="1_buhid"]
+[ext_resource type="Script" uid="uid://dtdiclixvi8dy" path="res://addons/Link to unit_property/unit_property.gd" id="2_7lwv5"]
+[ext_resource type="Script" uid="uid://drpew7sr0i7k7" path="res://addons/Link to Dia/unit_modules/spells_handler.gd" id="3_vxue7"]
+[ext_resource type="Script" uid="uid://d0v80dg1e131" path="res://addons/Link to Dia/_test/top_down/actor_adapt.gd" id="4_24wtd"]
+[ext_resource type="Script" uid="uid://b3g7vr3moqttj" path="res://addons/Link to Dia/unit_modules/buff_handler.gd" id="5_x7uwc"]
+[ext_resource type="Script" uid="uid://bu4k5ei0tui8f" path="res://addons/Link to unit_property/gui/property_label.gd" id="6_1svr1"]
+[ext_resource type="Script" uid="uid://bh5pmt2tqd6oa" path="res://addons/Link to Dia/_test/top_down/test_aoe_coll.gd" id="7_7lwv5"]
+
+[sub_resource type="Resource" id="Resource_buhid"]
+resource_local_to_scene = true
+script = ExtResource("2_7lwv5")
+metadata/_custom_type_script = "uid://dtdiclixvi8dy"
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_fnujy"]
+radius = 1.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vxue7"]
+radius = 1.0
+
+[node name="Actor2" type="Area2D" unique_id=1193047469 node_paths=PackedStringArray("s_handler", "buffs", "dia_adapter")]
+script = ExtResource("1_buhid")
+hp = SubResource("Resource_buhid")
+s_handler = NodePath("DiaSkillsHandler")
+buffs = NodePath("DiaBuffHandler")
+dia_adapter = NodePath("DBGDiaUnitAdapt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=822599099]
+shape = SubResource("CircleShape2D_fnujy")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=138567339]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DiaSkillsHandler" type="Timer" parent="." unique_id=823092002]
+script = ExtResource("3_vxue7")
+metadata/_custom_type_script = "uid://drpew7sr0i7k7"
+
+[node name="DBGDiaUnitAdapt" type="Node" parent="." unique_id=908553892 node_paths=PackedStringArray("actor")]
+script = ExtResource("4_24wtd")
+actor = NodePath("..")
+metadata/_custom_type_script = "uid://d0v80dg1e131"
+
+[node name="DiaBuffHandler" type="Timer" parent="." unique_id=531572275]
+wait_time = 0.3
+script = ExtResource("5_x7uwc")
+metadata/_custom_type_script = "uid://b3g7vr3moqttj"
+
+[node name="UnitPropertyLabel" type="Label" parent="." unique_id=1594707415 node_paths=PackedStringArray("label")]
+offset_left = -12.0
+offset_top = -80.0
+offset_right = 28.0
+offset_bottom = -57.0
+script = ExtResource("6_1svr1")
+label = NodePath(".")
+metadata/_custom_type_script = "uid://bu4k5ei0tui8f"
+
+[node name="BuffLabel" type="Label" parent="." unique_id=1766163021]
+offset_left = -15.0
+offset_top = 57.0
+offset_right = 32.0
+offset_bottom = 80.0
+text = "Buffs"
+
+[node name="DiaCollider" type="Area2D" parent="." unique_id=41986374 node_paths=PackedStringArray("adapt")]
+collision_mask = 0
+script = ExtResource("7_7lwv5")
+adapt = NodePath("../DBGDiaUnitAdapt")
+
+[node name="Cs" type="CollisionShape2D" parent="DiaCollider" unique_id=1749823803]
+shape = SubResource("CircleShape2D_vxue7")

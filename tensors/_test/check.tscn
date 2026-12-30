@@ -1,0 +1,133 @@
+[gd_scene load_steps=7 format=3 uid="uid://ecqw3lhuyq01"]
+
+[ext_resource type="Script" uid="uid://jkby158iqh32" path="res://shared/tensors/_test/check.gd" id="1_dvjle"]
+[ext_resource type="Script" uid="uid://bd0xcjun0syp0" path="res://shared/tensors/tens.gd" id="2_coky8"]
+[ext_resource type="Script" uid="uid://byll353nlal31" path="res://shared/tensors/_test/tensor_view.gd" id="3_c6vqy"]
+
+[sub_resource type="Resource" id="Resource_coky8"]
+script = ExtResource("2_coky8")
+nom = "P"
+sz = Vector3i(4, 4, 4)
+data = PackedFloat64Array(5, 0, 0, 8, 5, 0, 10, 9, 5, 15, 0, 10, 5, 0, 5, 9, 5, 0, 0, 5, 3, 0, 5, 5, 5, 10, 0, 10, 2, 0, 0, 5, 5, 0, 0, 5, 5, 0, 0, 5, 0, 5, 0, 10, 5, 0, 0, 5, 6, 0, 2, 15, 6, 0, 15, 8, 18, 21, 0, 20, 6, 4, 8, 10)
+csv = "5	0	0	8
+5	0	10	9
+5	15	0	10
+5	0	5	9
+5	0	0	5
+3	0	5	5
+5	10	0	10
+2	0	0	5
+5	0	0	5
+5	0	0	5
+0	5	0	10
+5	0	0	5
+6	0	2	15
+6	0	15	8
+18	21	0	20
+6	4	8	10"
+lay_00 = Vector4(5, 0, 0, 8)
+lay_01 = Vector4(5, 0, 10, 9)
+lay_02 = Vector4(5, 15, 0, 10)
+lay_03 = Vector4(5, 0, 5, 9)
+lay_10 = Vector4(5, 0, 0, 5)
+lay_11 = Vector4(3, 0, 5, 5)
+lay_12 = Vector4(5, 10, 0, 10)
+lay_13 = Vector4(2, 0, 0, 5)
+lay_20 = Vector4(5, 0, 0, 5)
+lay_21 = Vector4(5, 0, 0, 5)
+lay_22 = Vector4(0, 5, 0, 10)
+lay_23 = Vector4(5, 0, 0, 5)
+lay_30 = Vector4(6, 0, 2, 15)
+lay_31 = Vector4(6, 0, 15, 8)
+lay_32 = Vector4(18, 21, 0, 20)
+lay_33 = Vector4(6, 4, 8, 10)
+metadata/_custom_type_script = "uid://bd0xcjun0syp0"
+
+[sub_resource type="Resource" id="Resource_dvk0f"]
+script = ExtResource("2_coky8")
+nom = "Cost P"
+sz = Vector3i(4, 4, 4)
+data = PackedFloat64Array(-5, -5, -5, -6, -5, -3, -5, -6, -5, -5, 0, -18, -5, -2, -5, -6, 0, 932402368, 0, 0, 0, 0, 0, 0, -15, -9.996999740600586, -5, -21, 0, 0, 0, -4, 0, 0, 0, -2, -10, -5, 0, -15, 0, 0, 0, 0, -5, 0, 0, -8, -8, -5, -5, -15, -9, -5, -5, -8, -10, -10, -10, -20, -9, -5, -5, -10)
+lay_00 = Vector4(-5, -5, -5, -6)
+lay_01 = Vector4(-5, -3, -5, -6)
+lay_02 = Vector4(-5, -5, 0, -18)
+lay_03 = Vector4(-5, -2, -5, -6)
+lay_10 = Vector4(0, 932402370, 0, 0)
+lay_11 = Vector4(0, 0, 0, 0)
+lay_12 = Vector4(-15, -9.997, -5, -21)
+lay_13 = Vector4(0, 0, 0, -4)
+lay_20 = Vector4(0, 0, 0, -2)
+lay_21 = Vector4(-10, -5, 0, -15)
+lay_22 = Vector4(0, 0, 0, 0)
+lay_23 = Vector4(-5, 0, 0, -8)
+lay_30 = Vector4(-8, -5, -5, -15)
+lay_31 = Vector4(-9, -5, -5, -8)
+lay_32 = Vector4(-10, -10, -10, -20)
+lay_33 = Vector4(-9, -5, -5, -10)
+
+[sub_resource type="Resource" id="Resource_u7kex"]
+script = ExtResource("2_coky8")
+nom = "Balance P"
+sz = Vector3i(4, 4, 4)
+data = PackedFloat64Array(0, -5, -5, 2, 0, -3, 5, 3, 0, 10, 0, -8, 0, -2, 0, 3, 5, 932402368, 0, 5, 3, 0, 5, 5, -10, 0.0030002593994140625, -5, -11, 2, 0, 0, 1, 5, 0, 0, 3, -5, -5, 0, -10, 0, 5, 0, 10, 0, 0, 0, -3, -2, -5, -3, 0, -3, -5, 10, 0, 8, 11, -10, 0, -3, -1, 3, 0)
+lay_00 = Vector4(0, -5, -5, 2)
+lay_01 = Vector4(0, -3, 5, 3)
+lay_02 = Vector4(0, 10, 0, -8)
+lay_03 = Vector4(0, -2, 0, 3)
+lay_10 = Vector4(5, 932402370, 0, 5)
+lay_11 = Vector4(3, 0, 5, 5)
+lay_12 = Vector4(-10, 0.0030002594, -5, -11)
+lay_13 = Vector4(2, 0, 0, 1)
+lay_20 = Vector4(5, 0, 0, 3)
+lay_21 = Vector4(-5, -5, 0, -10)
+lay_22 = Vector4(0, 5, 0, 10)
+lay_23 = Vector4(0, 0, 0, -3)
+lay_30 = Vector4(-2, -5, -3, 0)
+lay_31 = Vector4(-3, -5, 10, 0)
+lay_32 = Vector4(8, 11, -10, 0)
+lay_33 = Vector4(-3, -1, 3, 0)
+
+[node name="tsn" type="Node2D" node_paths=PackedStringArray("dest")]
+script = ExtResource("1_dvjle")
+damage = SubResource("Resource_coky8")
+dest = NodePath("Dest")
+
+[node name="Dest" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="P" type="ColorRect" parent="Dest"]
+layout_mode = 0
+offset_right = 255.0
+offset_bottom = 378.0
+color = Color(0.4117647, 0.4117647, 0.4117647, 1)
+script = ExtResource("3_c6vqy")
+tns = SubResource("Resource_coky8")
+
+[node name="Cost P" type="ColorRect" parent="Dest"]
+layout_mode = 0
+offset_left = 300.0
+offset_top = 15.0
+offset_right = 577.0
+offset_bottom = 393.0
+color = Color(0.4117647, 0.4117647, 0.4117647, 1)
+script = ExtResource("3_c6vqy")
+tns = SubResource("Resource_dvk0f")
+
+[node name="Balance P" type="ColorRect" parent="Dest"]
+layout_mode = 0
+offset_left = 600.0
+offset_right = 850.0
+offset_bottom = 378.0
+color = Color(0.4117647, 0.4117647, 0.4117647, 1)
+script = ExtResource("3_c6vqy")
+tns = SubResource("Resource_u7kex")
+
+[node name="BEQ" type="Label" parent="."]
+offset_left = 668.0
+offset_top = 410.0
+offset_right = 802.0
+offset_bottom = 433.0
+text = "   0   0   0   0"

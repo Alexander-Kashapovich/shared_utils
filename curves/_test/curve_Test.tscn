@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://5gih4ob0mkrg"]
+
+[ext_resource type="Script" uid="uid://b3wi0bktonpv1" path="res://addons/Link to curves/_test/curve_test.gd" id="1_2rx3m"]
+[ext_resource type="Script" uid="uid://c6ayd3p57mvw5" path="res://addons/Link to curves/inpoint.gd" id="2_u73qa"]
+[ext_resource type="Script" uid="uid://c1xycqdg4k5up" path="res://addons/Link to curves/bezie3.gd" id="2_uaixl"]
+
+[sub_resource type="Resource" id="Resource_u73qa"]
+script = ExtResource("2_u73qa")
+posf = 0.16
+hf = 2.0
+
+[sub_resource type="Resource" id="Resource_ens2k"]
+script = ExtResource("2_u73qa")
+_norm_rad = 5.096361415823442
+norm = Vector2(0.92718375, 0.3746068)
+hf = 2.0
+metadata/_custom_type_script = "uid://c6ayd3p57mvw5"
+
+[sub_resource type="Resource" id="Resource_rjvb7"]
+script = ExtResource("2_u73qa")
+posf = 1.0
+metadata/_custom_type_script = "uid://c6ayd3p57mvw5"
+
+[sub_resource type="Resource" id="Resource_uwub2"]
+script = ExtResource("2_uaixl")
+middle = Array[ExtResource("2_u73qa")]([SubResource("Resource_u73qa"), SubResource("Resource_ens2k"), SubResource("Resource_rjvb7")])
+to = Vector2(1121, -11)
+_inpoints = PackedVector2Array(0, 0, 179.36, -201.76, 745.93677, 69.42136, 1121, -111, 1121, -11)
+_polinoms = PackedFloat64Array(1, 4, 6, 4, 1)
+metadata/_custom_type_script = "uid://c1xycqdg4k5up"
+
+[node name="CurveTest" type="Node2D" unique_id=855142316]
+script = ExtResource("1_2rx3m")
+bezier = SubResource("Resource_uwub2")
+
+[node name="P" type="Marker2D" parent="." unique_id=1750064041]
+position = Vector2(1121, -11)

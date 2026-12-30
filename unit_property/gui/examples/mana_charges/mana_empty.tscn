@@ -1,0 +1,20 @@
+[gd_scene load_steps=2 format=3 uid="uid://b41rpjrara1hl"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gkt2j"]
+bg_color = Color(0.7636893, 0.7778478, 0.78618765, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0.16470589, 0.2509804, 0)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="1" type="PanelContainer"]
+custom_minimum_size = Vector2(48, 48)
+offset_right = 48.0
+offset_bottom = 48.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_gkt2j")

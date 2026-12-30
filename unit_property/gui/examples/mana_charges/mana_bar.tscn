@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bt2xxh56sdqvo"]
+
+[ext_resource type="Script" uid="uid://b4d5mhjnybyg7" path="res://addons/Link to unit_property/gui/discrete_bar/discrete.gd" id="1_8v24w"]
+[ext_resource type="PackedScene" uid="uid://b41rpjrara1hl" path="res://addons/Link to unit_property/gui/examples/mana_charges/mana_empty.tscn" id="2_bg8r3"]
+[ext_resource type="PackedScene" uid="uid://b5rlkerj5vy4" path="res://addons/Link to unit_property/gui/examples/mana_charges/mana_full.tscn" id="3_qs8bc"]
+
+[node name="ManaBar" type="PanelContainer" unique_id=405520287]
+offset_right = 204.0
+offset_bottom = 48.0
+size_flags_horizontal = 4
+size_flags_vertical = 3
+script = ExtResource("1_8v24w")
+z_scene = ExtResource("2_bg8r3")
+o_scene = ExtResource("3_qs8bc")
+_max_val = 4.0
+_cur = 2.0
+sas = 2.0
+
+[node name="Bars" type="HBoxContainer" parent="." unique_id=769969512]
+layout_mode = 2

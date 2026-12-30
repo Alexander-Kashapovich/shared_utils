@@ -1,0 +1,50 @@
+[gd_resource type="Resource" script_class="SoleDesicionTree" format=3 uid="uid://eun8b6pjnd8o"]
+
+[ext_resource type="Script" uid="uid://6hi0dm351wbo" path="res://addons/Link to sole/zone_dtree/sole_dtree.gd" id="1_jicgh"]
+[ext_resource type="Script" uid="uid://cl2lhbo1yyhsp" path="res://addons/Link to sole/zone_dtree/condition/ctx_trial.gd" id="1_jr2v0"]
+[ext_resource type="Script" uid="uid://2deyp6fos8ij" path="res://addons/Link to sole/zone_dtree/sole_node_test.gd" id="1_q3dni"]
+[ext_resource type="Script" uid="uid://d3dy8xxpfw0u7" path="res://addons/Link to sole/zone_dtree/condition/composite.gd" id="2_ne74k"]
+
+[sub_resource type="Resource" id="Resource_hssfr"]
+script = ExtResource("1_jr2v0")
+key = "sis"
+metadata/_custom_type_script = "uid://cl2lhbo1yyhsp"
+
+[sub_resource type="Resource" id="Resource_qio04"]
+script = ExtResource("1_jr2v0")
+key = "sis"
+metadata/_custom_type_script = "uid://cl2lhbo1yyhsp"
+
+[sub_resource type="Resource" id="Resource_tw7ud"]
+script = ExtResource("2_ne74k")
+a = SubResource("Resource_hssfr")
+b = SubResource("Resource_qio04")
+op = 1
+metadata/_custom_type_script = "uid://d3dy8xxpfw0u7"
+
+[sub_resource type="Resource" id="Resource_m2cki"]
+script = ExtResource("1_jr2v0")
+key = "flag"
+metadata/_custom_type_script = "uid://cl2lhbo1yyhsp"
+
+[sub_resource type="Resource" id="Resource_b1so4"]
+script = ExtResource("2_ne74k")
+a = SubResource("Resource_tw7ud")
+b = SubResource("Resource_m2cki")
+metadata/_custom_type_script = "uid://d3dy8xxpfw0u7"
+
+[sub_resource type="Resource" id="Resource_pqc8w"]
+script = ExtResource("1_q3dni")
+metadata/_custom_type_script = "uid://2deyp6fos8ij"
+
+[sub_resource type="Resource" id="Resource_6r0wq"]
+script = ExtResource("1_q3dni")
+condition = SubResource("Resource_b1so4")
+next_true = SubResource("Resource_pqc8w")
+next_false = SubResource("Resource_pqc8w")
+metadata/_custom_type_script = "uid://2deyp6fos8ij"
+
+[resource]
+script = ExtResource("1_jicgh")
+root = SubResource("Resource_6r0wq")
+metadata/_custom_type_script = "uid://6hi0dm351wbo"

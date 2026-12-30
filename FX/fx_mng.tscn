@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dyc2pwsqarvo1"]
+
+[ext_resource type="Script" uid="uid://utnsepudlt6c" path="res://addons/Link to FX/fx_mng.gd" id="1_6a61e"]
+[ext_resource type="PackedScene" uid="uid://b8knddk6bjqkm" path="res://addons/Link to FX/fxs/text.tscn" id="2_wlrmi"]
+
+[node name="FxMng" type="Node" unique_id=1054750305]
+script = ExtResource("1_6a61e")
+text_scene = ExtResource("2_wlrmi")

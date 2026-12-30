@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://b8knddk6bjqkm"]
+
+[ext_resource type="Script" uid="uid://co3im8suk7l17" path="res://addons/Link to FX/fxs/text.gd" id="1_ddgl0"]
+
+[node name="Text" type="Node2D" unique_id=1747928762]
+script = ExtResource("1_ddgl0")
+
+[node name="Label" type="RichTextLabel" parent="." unique_id=1551419480]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -5.0
+offset_top = -23.0
+offset_right = 92.0
+offset_bottom = 23.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(5, 11.5)
+theme_override_font_sizes/normal_font_size = 26
+theme_override_font_sizes/bold_font_size = 26
+theme_override_font_sizes/bold_italics_font_size = 26
+theme_override_font_sizes/italics_font_size = 26
+theme_override_font_sizes/mono_font_size = 26
+bbcode_enabled = true
+text = "[outline_size=12]sas[/outline_size]"
+fit_content = true
+scroll_active = false
+autowrap_mode = 0

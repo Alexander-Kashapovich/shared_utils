@@ -1,0 +1,27 @@
+[gd_scene load_steps=4 format=3 uid="uid://cl3dclf2et8qa"]
+
+[ext_resource type="Script" uid="uid://dg8bpxoshnqy2" path="res://addons/Link to skills/projectiles/curve_projectile.gd" id="1_lhtyn"]
+
+[sub_resource type="Curve" id="Curve_avnbb"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.516129, 0.79775286), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Gradient" id="Gradient_bwbqt"]
+offsets = PackedFloat32Array(0, 0.3875, 1)
+colors = PackedColorArray(0.99391156, 1, 0.58373755, 1, 0.921897, 0.62171423, 0.295226, 1, 0.57925403, 1.0829419e-06, 1.4439226e-07, 1)
+
+[node name="Fireball" type="Node2D"]
+z_index = 2
+script = ExtResource("1_lhtyn")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="."]
+amount = 64
+lifetime = 0.27
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 100.0
+initial_velocity_max = 100.0
+scale_amount_min = 4.0
+scale_amount_max = 8.0
+scale_amount_curve = SubResource("Curve_avnbb")
+color_ramp = SubResource("Gradient_bwbqt")

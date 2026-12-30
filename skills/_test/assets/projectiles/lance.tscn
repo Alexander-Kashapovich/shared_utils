@@ -1,0 +1,42 @@
+[gd_scene load_steps=5 format=3 uid="uid://d01cxd8jq4xji"]
+
+[ext_resource type="Script" uid="uid://bepkwmf3dmwmt" path="res://addons/Link to skills/projectiles/lance_projectile.gd" id="1_bmvwp"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_e0uar"]
+radius = 25.0
+
+[sub_resource type="Gradient" id="Gradient_pfcfh"]
+offsets = PackedFloat32Array(0, 0.32677165, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.9999998, 0.85608166, 0.53161, 0.7637795, 0.99999994, 0.7268591, 0.39657322, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_6xtl8"]
+gradient = SubResource("Gradient_pfcfh")
+width = 16
+height = 16
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[node name="Lance" type="Node2D"]
+script = ExtResource("1_bmvwp")
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_layer = 0
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("CircleShape2D_e0uar")
+
+[node name="ColorRect" type="TextureRect" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -129.5
+offset_top = -8.0
+offset_right = 129.5
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_6xtl8")

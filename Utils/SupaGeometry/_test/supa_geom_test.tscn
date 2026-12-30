@@ -1,0 +1,35 @@
+[gd_scene load_steps=4 format=3 uid="uid://cgoesidm5813"]
+
+[ext_resource type="Script" uid="uid://bkk4gioj0q7c3" path="res://addons/Link to Utils/SupaGeometry/_test/supa_geom_test.gd" id="1_05rbb"]
+[ext_resource type="Script" uid="uid://ca2tenmlekywa" path="res://addons/Link to Utils/SupaGeometry/_test/radial.gd" id="2_6y7cm"]
+[ext_resource type="Script" uid="uid://hb6bkj3tj8fr" path="res://addons/Link to Utils/SupaGeometry/_test/poly.gd" id="3_vaxx1"]
+
+[node name="SupaGeomTest" type="Node2D"]
+script = ExtResource("1_05rbb")
+
+[node name="Radial" type="Control" parent="." node_paths=PackedStringArray("from", "to")]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 277.0
+offset_top = 146.0
+offset_right = 277.0
+offset_bottom = 146.0
+script = ExtResource("2_6y7cm")
+sectors = 37
+from = NodePath("Node2D")
+to = NodePath("Node2D2")
+
+[node name="Node2D" type="Node2D" parent="Radial"]
+position = Vector2(-171, -31)
+
+[node name="Node2D2" type="Node2D" parent="Radial"]
+position = Vector2(-82, -21)
+
+[node name="Poly" type="Polygon2D" parent="."]
+position = Vector2(192, 22)
+color = Color(1, 1, 1, 0.39215687)
+polygon = PackedVector2Array(94, 133, 193, 153, 298, 146, 295, 104, 254, 75, 155, 22, 109, 37, 103, 87, 110, 101, 152, 114, 97, 127)
+script = ExtResource("3_vaxx1")
+dt = 0.5
+mu = 0.53
+iters = 5

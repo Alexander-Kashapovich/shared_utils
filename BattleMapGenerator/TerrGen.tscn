@@ -1,0 +1,85 @@
+[gd_scene load_steps=27 format=3 uid="uid://rb1h4jnuuryk"]
+
+[ext_resource type="Script" uid="uid://bsmjbay7wx75p" path="res://addons/TerrainGenerator/map _renderer.gd" id="1_iwxtd"]
+[ext_resource type="Script" uid="uid://sp0or2driuvf" path="res://addons/TerrainGenerator/map_generator.gd" id="1_os2uh"]
+[ext_resource type="Script" uid="uid://bld2wt75o8mdx" path="res://addons/TerrainGenerator/noise_drawer.gd" id="3_vbpka"]
+[ext_resource type="Script" uid="uid://bo4ytk6vrv67i" path="res://addons/TerrainGenerator/texture_placer.gd" id="5_g5qkp"]
+[ext_resource type="Script" uid="uid://cfmtbh6dgnd0j" path="res://addons/TerrainGenerator/misc/texture_map.gd" id="6_7c3mx"]
+[ext_resource type="Texture2D" uid="uid://5ewggkcwhgg2" path="res://assets/GroundTextures/camp1.png" id="6_twbju"]
+[ext_resource type="Texture2D" uid="uid://dptq3h4b1alfi" path="res://assets/GroundTextures/camp2.png" id="7_wxff7"]
+[ext_resource type="Texture2D" uid="uid://b52hse8yoqoi6" path="res://assets/GroundTextures/grass1.png" id="8_wuh1g"]
+[ext_resource type="Texture2D" uid="uid://dpdt5yg2cul6t" path="res://assets/GroundTextures/grass2.png" id="9_wkqvm"]
+[ext_resource type="Texture2D" uid="uid://b24n3s5dmhugg" path="res://assets/GroundTextures/grass3.png" id="10_bloiy"]
+[ext_resource type="Texture2D" uid="uid://vgvycu5alyhr" path="res://assets/GroundTextures/grass4.png" id="11_715dr"]
+[ext_resource type="Texture2D" uid="uid://cjry3q114ifms" path="res://assets/GroundTextures/ground1.png" id="12_xow0a"]
+[ext_resource type="Texture2D" uid="uid://ghn0tt077oa" path="res://assets/GroundTextures/ground2.png" id="13_6auno"]
+[ext_resource type="Texture2D" uid="uid://c2sdmi03mombk" path="res://assets/GroundTextures/ground3.png" id="14_nr5fb"]
+[ext_resource type="Texture2D" uid="uid://c6do80vw07ltp" path="res://assets/GroundTextures/ground4.png" id="15_ercfl"]
+[ext_resource type="Texture2D" uid="uid://ciluaob40f2ty" path="res://assets/GroundTextures/ground_grass1.png" id="16_4g60o"]
+[ext_resource type="Texture2D" uid="uid://c56broglnx4y7" path="res://assets/GroundTextures/ground_grass2.png" id="17_fq6ak"]
+[ext_resource type="Script" uid="uid://dixuv0n5g2t4w" path="res://addons/TerrainGenerator/_test/terrain_drawer.gd" id="18_os2uh"]
+[ext_resource type="Script" uid="uid://bmu8ewtd440t3" path="res://addons/TerrainGenerator/heightmap_generator.gd" id="18_t8rp1"]
+[ext_resource type="Texture2D" uid="uid://cpy11hwgxg5as" path="res://assets/GroundTextures/hgrass2.png" id="18_v8t3c"]
+[ext_resource type="Texture2D" uid="uid://clmqdeo6akwh6" path="res://assets/GroundTextures/hgrass.png" id="19_bad0h"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_kc607"]
+noise_type = 0
+frequency = 0.0032
+fractal_type = 0
+fractal_octaves = 2
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_jafkd"]
+noise_type = 3
+frequency = 0.0239
+
+[sub_resource type="Gradient" id="Gradient_gapqo"]
+offsets = PackedFloat32Array(0.003125, 0.99708456)
+colors = PackedColorArray(0.54341304, 0.60222894, 0.7587444, 1, 0.9942977, 0.8938757, 0.84660524, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_t8rp1"]
+gradient = SubResource("Gradient_gapqo")
+
+[sub_resource type="Resource" id="Resource_7c3mx"]
+script = ExtResource("6_7c3mx")
+_texs = [Array[CompressedTexture2D]([ExtResource("12_xow0a"), ExtResource("13_6auno"), ExtResource("14_nr5fb"), ExtResource("15_ercfl")]), Array[CompressedTexture2D]([ExtResource("6_twbju"), ExtResource("7_wxff7")]), Array[CompressedTexture2D]([ExtResource("8_wuh1g"), ExtResource("9_wkqvm"), ExtResource("10_bloiy"), ExtResource("11_715dr")]), Array[CompressedTexture2D]([ExtResource("16_4g60o"), ExtResource("17_fq6ak")]), Array[CompressedTexture2D]([ExtResource("18_v8t3c"), ExtResource("19_bad0h")])]
+_map = PackedFloat32Array(0, 0.216, 0.542, 0.705, 1)
+Layer_0 = 0
+Layer_1 = 0.216
+Layer_2 = 0.542
+Layer_3 = 0.705
+Layer_4 = 1.0
+Map = [Array[CompressedTexture2D]([ExtResource("12_xow0a"), ExtResource("13_6auno"), ExtResource("14_nr5fb"), ExtResource("15_ercfl")]), Array[CompressedTexture2D]([ExtResource("6_twbju"), ExtResource("7_wxff7")]), Array[CompressedTexture2D]([ExtResource("8_wuh1g"), ExtResource("9_wkqvm"), ExtResource("10_bloiy"), ExtResource("11_715dr")]), Array[CompressedTexture2D]([ExtResource("16_4g60o"), ExtResource("17_fq6ak")]), Array[CompressedTexture2D]([ExtResource("18_v8t3c"), ExtResource("19_bad0h")])]
+metadata/_custom_type_script = "uid://cfmtbh6dgnd0j"
+
+[node name="TerrGen" type="Node2D"]
+script = ExtResource("1_os2uh")
+map_size = Vector2i(1024, 1024)
+step = 12
+
+[node name="HeightMapGenerator" type="Node" parent="."]
+script = ExtResource("18_t8rp1")
+noise_big = SubResource("FastNoiseLite_kc607")
+noise_small = SubResource("FastNoiseLite_jafkd")
+
+[node name="Renderer" type="SubViewport" parent="."]
+disable_3d = true
+transparent_bg = true
+handle_input_locally = false
+gui_disable_input = true
+size = Vector2i(1024, 1024)
+render_target_update_mode = 1
+script = ExtResource("1_iwxtd")
+
+[node name="MapTexturePlacer" type="Node2D" parent="Renderer"]
+script = ExtResource("5_g5qkp")
+h_grad = SubResource("GradientTexture2D_t8rp1")
+tex_map = SubResource("Resource_7c3mx")
+
+[node name="TerrainDrawer" type="Node2D" parent="."]
+z_index = -128
+script = ExtResource("18_os2uh")
+metadata/_custom_type_script = "uid://dixuv0n5g2t4w"
+
+[node name="NoiseDrawer" type="MultiMeshInstance2D" parent="."]
+script = ExtResource("3_vbpka")
+threshold = 0.19008

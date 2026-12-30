@@ -1,0 +1,33 @@
+[gd_scene load_steps=6 format=3 uid="uid://bbq0n40ga7vgy"]
+
+[ext_resource type="Script" uid="uid://ck5y4uwpen8wi" path="res://addons/Link to skills/projectiles/chain_projectile.gd" id="1_sgy2q"]
+[ext_resource type="Shader" uid="uid://43kjtmlkmlbh" path="res://addons/Link to skills/_test/assets/projectiles/chain_light.gdshader" id="2_sgy2q"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_sgy2q"]
+noise_type = 2
+frequency = 0.0225
+offset = Vector3(46.15, 0, 0)
+fractal_type = 0
+fractal_octaves = 2
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_dpage"]
+width = 32
+height = 32
+noise = SubResource("FastNoiseLite_sgy2q")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_sgy2q"]
+shader = ExtResource("2_sgy2q")
+shader_parameter/speed = 1.0
+shader_parameter/noise_sampler = SubResource("NoiseTexture2D_dpage")
+
+[node name="ChainLight" type="Node2D"]
+script = ExtResource("1_sgy2q")
+max_radius = 400.0
+jumps = 12
+time = 0.159
+
+[node name="R" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_sgy2q")
+offset_right = 407.0
+offset_bottom = 46.0
+color = Color(0.21568628, 1, 1, 1)

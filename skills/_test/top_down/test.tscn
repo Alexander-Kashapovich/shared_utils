@@ -1,0 +1,247 @@
+[gd_scene format=3 uid="uid://b6eiuyjpv6kjj"]
+
+[ext_resource type="Script" uid="uid://cw0482mnwhme4" path="res://addons/Link to Dia/_test/top_down/test.gd" id="1_78cdn"]
+[ext_resource type="Script" uid="uid://igl5wr5jn8qh" path="res://addons/Link to Dia/main_reses/skill.gd" id="2_xi38h"]
+[ext_resource type="Script" uid="uid://csihjt1coune8" path="res://addons/Link to Dia/providers/pr_skill.gd" id="3_dn0qs"]
+[ext_resource type="PackedScene" uid="uid://dedgrdu5vvvi7" path="res://addons/Link to Dia/_test/assets/projectiles/bolt.tscn" id="4_y1a1t"]
+[ext_resource type="Script" uid="uid://xlrjfirdp2ey" path="res://addons/Link to Dia/main_reses/effect.gd" id="5_h7ked"]
+[ext_resource type="Script" uid="uid://ca5ghqgonmul7" path="res://addons/Link to Dia/test_cast/test_cast_evaluator.gd" id="7_elbrs"]
+[ext_resource type="PackedScene" uid="uid://dl5xdjq18plas" path="res://addons/Link to Dia/_test/assets/fxs/boom.tscn" id="7_iqacp"]
+[ext_resource type="Script" uid="uid://dq3x0rnf8xa62" path="res://addons/Link to Dia/effects/add_fx_effect.gd" id="8_elbrs"]
+[ext_resource type="Script" uid="uid://bgcv7pwtk4r1w" path="res://addons/Link to Dia/test_cast/test_cast_selector.gd" id="8_iv7c0"]
+[ext_resource type="Script" uid="uid://4ik60cr210hr" path="res://addons/Link to Dia/providers/provider.gd" id="10_iv7c0"]
+[ext_resource type="Script" uid="uid://dtdiclixvi8dy" path="res://addons/Link to unit_property/unit_property.gd" id="10_y1a1t"]
+[ext_resource type="Script" uid="uid://26jw42og1qgp" path="res://addons/Link to Dia/buff.gd" id="11_6rtlq"]
+[ext_resource type="Script" uid="uid://dmp5dexvykjt3" path="res://addons/Link to Dia/effects/hurt.gd" id="11_mf1xb"]
+[ext_resource type="PackedScene" uid="uid://c3wpqnei5b8gp" path="res://addons/Link to Dia/_test/assets/fxs/burn.tscn" id="12_cmuhn"]
+[ext_resource type="Script" uid="uid://dj6pymbk4h4ek" path="res://addons/Link to Dia/effects/apply_buff.gd" id="12_mf1xb"]
+[ext_resource type="Script" uid="uid://cht0e4eoscsap" path="res://addons/Link to Dia/providers/aoe.gd" id="15_6rtlq"]
+[ext_resource type="PackedScene" uid="uid://bbq0n40ga7vgy" path="res://addons/Link to Dia/_test/assets/projectiles/chain_light.tscn" id="16_mf1xb"]
+[ext_resource type="PackedScene" uid="uid://d01cxd8jq4xji" path="res://addons/Link to Dia/_test/assets/projectiles/lance.tscn" id="17_cmuhn"]
+[ext_resource type="PackedScene" uid="uid://brth0smnoqljq" path="res://addons/Link to Dia/_test/top_down/test_actor.tscn" id="21_uj6sr"]
+[ext_resource type="PackedScene" uid="uid://dsohp8dyryit5" path="res://addons/Link to monitors/monitors.tscn" id="21_yj34j"]
+[ext_resource type="PackedScene" uid="uid://cx5ce2m3s86v0" path="res://addons/Link to monitors/sys_monitors/Temp.tscn" id="22_uj6sr"]
+
+[sub_resource type="Resource" id="Resource_6rtlq"]
+script = ExtResource("11_mf1xb")
+val = 2.0
+metadata/_custom_type_script = "uid://dmp5dexvykjt3"
+
+[sub_resource type="Resource" id="Resource_mf1xb"]
+script = ExtResource("3_dn0qs")
+skill_scene = ExtResource("4_y1a1t")
+target_effects = Array[ExtResource("5_h7ked")]([SubResource("Resource_6rtlq")])
+metadata/_custom_type_script = "uid://csihjt1coune8"
+
+[sub_resource type="Resource" id="Resource_cmuhn"]
+script = ExtResource("2_xi38h")
+nom = "Bolt"
+cast_range = 500.0
+_provider = SubResource("Resource_mf1xb")
+metadata/_custom_type_script = "uid://igl5wr5jn8qh"
+
+[sub_resource type="Resource" id="Resource_ribju"]
+script = ExtResource("11_mf1xb")
+val = 1.0
+metadata/_custom_type_script = "uid://dmp5dexvykjt3"
+
+[sub_resource type="Resource" id="Resource_w3btb"]
+script = ExtResource("8_elbrs")
+fx_scene = ExtResource("12_cmuhn")
+length = 0.1
+metadata/_custom_type_script = "uid://dq3x0rnf8xa62"
+
+[sub_resource type="Resource" id="Resource_yj34j"]
+script = ExtResource("10_iv7c0")
+target_effects = Array[ExtResource("5_h7ked")]([SubResource("Resource_ribju"), SubResource("Resource_w3btb")])
+metadata/_custom_type_script = "uid://4ik60cr210hr"
+
+[sub_resource type="Resource" id="Resource_uj6sr"]
+script = ExtResource("11_6rtlq")
+buff = SubResource("Resource_yj34j")
+tick = 0.1
+time = 1.9
+metadata/_custom_type_script = "uid://26jw42og1qgp"
+
+[sub_resource type="Resource" id="Resource_5qfhb"]
+script = ExtResource("12_mf1xb")
+buff = SubResource("Resource_uj6sr")
+metadata/_custom_type_script = "uid://dj6pymbk4h4ek"
+
+[sub_resource type="Resource" id="Resource_bl0rc"]
+script = ExtResource("10_iv7c0")
+target_effects = Array[ExtResource("5_h7ked")]([SubResource("Resource_5qfhb")])
+metadata/_custom_type_script = "uid://4ik60cr210hr"
+
+[sub_resource type="Resource" id="Resource_gphp6"]
+script = ExtResource("2_xi38h")
+nom = "Burn"
+_provider = SubResource("Resource_bl0rc")
+metadata/_custom_type_script = "uid://igl5wr5jn8qh"
+
+[sub_resource type="Resource" id="Resource_ma458"]
+script = ExtResource("8_elbrs")
+fx_scene = ExtResource("7_iqacp")
+length = 2.0
+metadata/_custom_type_script = "uid://dq3x0rnf8xa62"
+
+[sub_resource type="Resource" id="Resource_y66tx"]
+script = ExtResource("15_6rtlq")
+radius = 150.0
+place_effects = Array[ExtResource("5_h7ked")]([SubResource("Resource_ma458")])
+target_effects = Array[ExtResource("5_h7ked")]([SubResource("Resource_5qfhb")])
+metadata/_custom_type_script = "uid://cht0e4eoscsap"
+
+[sub_resource type="Resource" id="Resource_cw1ig"]
+script = ExtResource("2_xi38h")
+nom = "Boom"
+cast_range = 400.0
+_provider = SubResource("Resource_y66tx")
+metadata/_custom_type_script = "uid://igl5wr5jn8qh"
+
+[sub_resource type="Resource" id="Resource_gki0x"]
+script = ExtResource("11_mf1xb")
+metadata/_custom_type_script = "uid://dmp5dexvykjt3"
+
+[sub_resource type="Resource" id="Resource_jg0oy"]
+script = ExtResource("3_dn0qs")
+skill_scene = ExtResource("16_mf1xb")
+target_effects = Array[ExtResource("5_h7ked")]([SubResource("Resource_gki0x")])
+metadata/_custom_type_script = "uid://csihjt1coune8"
+
+[sub_resource type="Resource" id="Resource_x5ey8"]
+script = ExtResource("2_xi38h")
+nom = "ChainLighting"
+_provider = SubResource("Resource_jg0oy")
+metadata/_custom_type_script = "uid://igl5wr5jn8qh"
+
+[sub_resource type="Resource" id="Resource_cj5qr"]
+script = ExtResource("11_mf1xb")
+metadata/_custom_type_script = "uid://dmp5dexvykjt3"
+
+[sub_resource type="Resource" id="Resource_88qow"]
+script = ExtResource("3_dn0qs")
+skill_scene = ExtResource("17_cmuhn")
+target_effects = Array[ExtResource("5_h7ked")]([SubResource("Resource_cj5qr")])
+metadata/_custom_type_script = "uid://csihjt1coune8"
+
+[sub_resource type="Resource" id="Resource_605gy"]
+script = ExtResource("2_xi38h")
+nom = "Lance"
+_provider = SubResource("Resource_88qow")
+metadata/_custom_type_script = "uid://igl5wr5jn8qh"
+
+[sub_resource type="Resource" id="Resource_duy16"]
+script = ExtResource("15_6rtlq")
+metadata/_custom_type_script = "uid://cht0e4eoscsap"
+
+[sub_resource type="Resource" id="Resource_4qbe3"]
+script = ExtResource("2_xi38h")
+nom = "AOEDRAGON"
+_provider = SubResource("Resource_duy16")
+metadata/_custom_type_script = "uid://igl5wr5jn8qh"
+
+[sub_resource type="Resource" id="Resource_jflce"]
+resource_local_to_scene = true
+script = ExtResource("10_y1a1t")
+metadata/_custom_type_script = "uid://dtdiclixvi8dy"
+
+[sub_resource type="Resource" id="Resource_u7uh0"]
+resource_local_to_scene = true
+script = ExtResource("10_y1a1t")
+metadata/_custom_type_script = "uid://dtdiclixvi8dy"
+
+[sub_resource type="Resource" id="Resource_pgq01"]
+resource_local_to_scene = true
+script = ExtResource("10_y1a1t")
+metadata/_custom_type_script = "uid://dtdiclixvi8dy"
+
+[sub_resource type="Resource" id="Resource_uig3i"]
+resource_local_to_scene = true
+script = ExtResource("10_y1a1t")
+metadata/_custom_type_script = "uid://dtdiclixvi8dy"
+
+[sub_resource type="Resource" id="Resource_m7sdm"]
+resource_local_to_scene = true
+script = ExtResource("10_y1a1t")
+metadata/_custom_type_script = "uid://dtdiclixvi8dy"
+
+[sub_resource type="Resource" id="Resource_opx3j"]
+resource_local_to_scene = true
+script = ExtResource("10_y1a1t")
+metadata/_custom_type_script = "uid://dtdiclixvi8dy"
+
+[sub_resource type="Resource" id="Resource_xwv5m"]
+resource_local_to_scene = true
+script = ExtResource("10_y1a1t")
+metadata/_custom_type_script = "uid://dtdiclixvi8dy"
+
+[sub_resource type="Resource" id="Resource_02w7c"]
+resource_local_to_scene = true
+script = ExtResource("10_y1a1t")
+metadata/_custom_type_script = "uid://dtdiclixvi8dy"
+
+[node name="Test" type="Node2D" unique_id=17556101 node_paths=PackedStringArray("p", "t")]
+script = ExtResource("1_78cdn")
+p = NodePath("Player")
+t = NodePath("Taret")
+skills = Array[ExtResource("2_xi38h")]([SubResource("Resource_cmuhn"), SubResource("Resource_gphp6"), SubResource("Resource_cw1ig"), SubResource("Resource_x5ey8"), SubResource("Resource_605gy"), SubResource("Resource_4qbe3")])
+
+[node name="Taret" parent="." unique_id=1300882065 instance=ExtResource("21_uj6sr")]
+position = Vector2(1525, 364)
+hp = SubResource("Resource_jflce")
+col = Color(0.8784314, 0, 0, 1)
+
+[node name="Actor5" parent="." unique_id=1880449534 instance=ExtResource("21_uj6sr")]
+position = Vector2(1360, 534)
+hp = SubResource("Resource_u7uh0")
+col = Color(0.8784314, 0, 0, 1)
+
+[node name="Actor3" parent="." unique_id=1677441811 instance=ExtResource("21_uj6sr")]
+position = Vector2(1204, 244)
+hp = SubResource("Resource_pgq01")
+col = Color(0.8784314, 0, 0, 1)
+
+[node name="Actor4" parent="." unique_id=1819452266 instance=ExtResource("21_uj6sr")]
+position = Vector2(1248, 325)
+hp = SubResource("Resource_uig3i")
+col = Color(0.8784314, 0, 0, 1)
+
+[node name="Actor6" parent="." unique_id=1351343043 instance=ExtResource("21_uj6sr")]
+position = Vector2(1321, 421)
+hp = SubResource("Resource_m7sdm")
+col = Color(0.8784314, 0, 0, 1)
+
+[node name="Actor7" parent="." unique_id=1169440905 instance=ExtResource("21_uj6sr")]
+position = Vector2(1153, 320)
+hp = SubResource("Resource_opx3j")
+col = Color(0.8784314, 0, 0, 1)
+
+[node name="Actor8" parent="." unique_id=1983615096 instance=ExtResource("21_uj6sr")]
+position = Vector2(1072, 247)
+hp = SubResource("Resource_xwv5m")
+col = Color(0.8784314, 0, 0, 1)
+
+[node name="Player" parent="." unique_id=2041691698 instance=ExtResource("21_uj6sr")]
+position = Vector2(905, 899)
+hp = SubResource("Resource_02w7c")
+col = Color(0, 0, 0.8784314, 1)
+
+[node name="DBG" parent="." unique_id=1967875074 instance=ExtResource("21_yj34j")]
+offset_left = 7.0
+offset_top = 4.0
+offset_right = 223.0
+offset_bottom = 189.0
+
+[node name="Temp" parent="." unique_id=1295168130 instance=ExtResource("22_uj6sr")]
+offset_left = 270.0
+offset_top = 32.0
+offset_right = 343.0
+offset_bottom = 79.0
+
+[node name="Logger" type="RichTextLabel" parent="." unique_id=1729152974]
+offset_left = 5.0
+offset_top = 193.0
+offset_right = 252.0
+offset_bottom = 1056.0
+scroll_following = true

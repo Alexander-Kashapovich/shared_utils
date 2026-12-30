@@ -1,0 +1,11 @@
+NavoMng:
+	NavoPlain:
+		Trees....
+
+
+Regs:
+	Plain - quad reg
+Special - Cut from
+Road - segment reg with Width
+Convex - kinda circle
+Custom - ?

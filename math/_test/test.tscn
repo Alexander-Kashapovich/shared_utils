@@ -1,0 +1,32 @@
+[gd_scene load_steps=5 format=3 uid="uid://bis5ci8idredo"]
+
+[ext_resource type="Script" uid="uid://cyjacxmi1vbj4" path="res://addons/Link to math/_test/test.gd" id="1_bikyj"]
+[ext_resource type="Script" uid="uid://cmi4nfeyhty67" path="res://addons/Link to math/math_f.gd" id="2_cj48o"]
+
+[sub_resource type="Curve" id="Curve_cj48o"]
+_limits = [-2.2351741e-10, 2.3806689, 1.0, 50.0]
+_data = [Vector2(1, 2.3806689), 0.0, 0.0, 0, 0, Vector2(3.45, 2.131969), 0.0, 0.0, 0, 0, Vector2(5.9, 1.9303156), 0.0, 0.0, 0, 0, Vector2(8.35, 1.763513), 0.0, 0.0, 0, 0, Vector2(10.8, 1.6232449), 0.0, 0.0, 0, 0, Vector2(13.25, 1.5036464), 0.0, 0.0, 0, 0, Vector2(15.7, 1.4004622), 0.0, 0.0, 0, 0, Vector2(18.15, 1.3105301), 0.0, 0.0, 0, 0, Vector2(20.6, 1.2314513), 0.0, 0.0, 0, 0, Vector2(23.05, 1.1613728), 0.0, 0.0, 0, 0, Vector2(25.5, 1.0988407), 0.0, 0.0, 0, 0, Vector2(27.95, 1.0426985), 0.0, 0.0, 0, 0, Vector2(30.4, 0.9920143), 0.0, 0.0, 0, 0, Vector2(32.85, 0.94602907), 0.0, 0.0, 0, 0, Vector2(35.3, 0.90411824), 0.0, 0.0, 0, 0, Vector2(37.75, 0.86576337), 0.0, 0.0, 0, 0, Vector2(40.2, 0.8305303), 0.0, 0.0, 0, 0, Vector2(42.65, 0.7980527), 0.0, 0.0, 0, 0, Vector2(45.1, 0.7680197), 0.0, 0.0, 0, 0, Vector2(47.55, 0.74016505), 0.0, 0.0, 0, 0]
+point_count = 20
+
+[sub_resource type="Resource" id="Resource_8yyoa"]
+script = ExtResource("2_cj48o")
+expr = "(a + b * x) /
+(c + d * x)"
+from = 1.0
+to = 50.0
+_curve = SubResource("Curve_cj48o")
+_params = Dictionary[String, float]({
+"a": 50.0,
+"b": 0.0,
+"c": 20.0025,
+"d": 1.0
+})
+param_a = 50.0
+param_b = 0.0
+param_c = 20.0025
+param_d = 1.0
+metadata/_custom_type_script = "uid://cmi4nfeyhty67"
+
+[node name="Test" type="Node2D"]
+script = ExtResource("1_bikyj")
+fnc = SubResource("Resource_8yyoa")

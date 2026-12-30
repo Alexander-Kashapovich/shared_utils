@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bh04pjxgalpik"]
+
+[ext_resource type="Script" uid="uid://bs1o1ltekqhvd" path="res://addons/Link to unit_property/gui/examples/circle_bar.gd" id="1_wyjfi"]
+
+[node name="CircleBar" type="Control" unique_id=1496096067]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_wyjfi")
+_max_val = 50.0
+_cur = 25.2675
+sas = 25.2675

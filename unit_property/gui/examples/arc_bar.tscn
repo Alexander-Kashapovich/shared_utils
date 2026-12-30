@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bint6bedx8uvh"]
+
+[ext_resource type="Script" uid="uid://b3floc3dvg7px" path="res://addons/Link to unit_property/gui/arc/property_arc_bar.gd" id="1_be5sg"]
+[ext_resource type="Script" uid="uid://cldrcdmufvsl4" path="res://addons/Link to unit_property/gui/arc/drawer.gd" id="2_phy2x"]
+
+[node name="ArcBar" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_be5sg")
+_max_val = 50.0
+_cur = 30.0
+sas = 30.0
+
+[node name="Drawer" type="Node2D" parent="."]
+script = ExtResource("2_phy2x")
+wide = 9.3965
+p = 0.6

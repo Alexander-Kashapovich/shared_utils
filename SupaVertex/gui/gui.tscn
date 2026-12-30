@@ -1,0 +1,40 @@
+[gd_scene load_steps=6 format=3 uid="uid://dern0p6ekk33l"]
+
+[ext_resource type="Script" uid="uid://baloas0p8nhuh" path="res://addons/supa/gui/gui.gd" id="1_18hk1"]
+[ext_resource type="Texture2D" uid="uid://dikov5gboeard" path="res://addons/supa/assets/restore.svg" id="2_m6h24"]
+[ext_resource type="Texture2D" uid="uid://bugcgenykub21" path="res://addons/supa/assets/drag.svg" id="3_wp0a4"]
+[ext_resource type="Texture2D" uid="uid://cgn6h2s284a6b" path="res://addons/supa/assets/magnet.svg" id="4_rl13u"]
+[ext_resource type="Texture2D" uid="uid://c2ar3t5t23i5c" path="res://addons/supa/assets/vortex.svg" id="5_wp0a4"]
+
+[node name="Ui" type="HBoxContainer"]
+offset_right = 231.0
+offset_bottom = 32.0
+script = ExtResource("1_18hk1")
+
+[node name="DragBut" type="Button" parent="."]
+layout_mode = 2
+toggle_mode = true
+icon = ExtResource("3_wp0a4")
+
+[node name="RestoreBut" type="Button" parent="."]
+layout_mode = 2
+toggle_mode = true
+icon = ExtResource("2_m6h24")
+
+[node name="AttractBut" type="Button" parent="."]
+layout_mode = 2
+toggle_mode = true
+icon = ExtResource("4_rl13u")
+
+[node name="VortexBut" type="Button" parent="."]
+layout_mode = 2
+toggle_mode = true
+icon = ExtResource("5_wp0a4")
+
+[node name="Label3" type="Label" parent="."]
+layout_mode = 2
+
+[connection signal="toggled" from="DragBut" to="." method="_on_drag_but_toggled"]
+[connection signal="toggled" from="RestoreBut" to="." method="_on_restore_but_toggled"]
+[connection signal="toggled" from="AttractBut" to="." method="_on_attract_but_toggled"]
+[connection signal="toggled" from="VortexBut" to="." method="_on_vortex_but_toggled"]

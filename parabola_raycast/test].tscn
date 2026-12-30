@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://c30jkw11w1u01"]
+
+[ext_resource type="Script" uid="uid://jh2l2lnu4jpc" path="res://addons/Link to parabola_raycast/test].gd" id="1_0dj6x"]
+[ext_resource type="Script" uid="uid://cxfvxlpjruv4l" path="res://addons/Link to parabola_raycast/parabola_draw.gd" id="2_stu1e"]
+[ext_resource type="Script" uid="uid://6l26mrxgsj1s" path="res://addons/Link to parabola_raycast/parabola_cast.gd" id="3_btpxt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dih6p"]
+size = Vector2(100, 100)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_n6681"]
+radius = 131.02
+
+[node name="Test]" type="Node2D" unique_id=709797628]
+script = ExtResource("1_0dj6x")
+
+[node name="ParabolaCast" type="Node2D" parent="." unique_id=1161412627]
+position = Vector2(71.99999, 212)
+rotation = -0.5851691
+script = ExtResource("3_btpxt")
+_collision_mask = 1
+dir = Vector2(1, 0)
+gravity_dir = Vector2(0, 1)
+metadata/_custom_type_script = "uid://6l26mrxgsj1s"
+
+[node name="ParabolaDrawer" type="Node2D" parent="ParabolaCast" unique_id=723722407 node_paths=PackedStringArray("parabola")]
+scale = Vector2(1.0000001, 1.0000001)
+script = ExtResource("2_stu1e")
+parabola = NodePath("..")
+coll_col = Color(0.8627451, 0.078431375, 0.23529412, 1)
+metadata/_custom_type_script = "uid://cxfvxlpjruv4l"
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1592209442]
+position = Vector2(687, 76)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=482703186]
+shape = SubResource("RectangleShape2D_dih6p")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=567036933]
+position = Vector2(554, 378)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1476561430]
+shape = SubResource("CircleShape2D_n6681")

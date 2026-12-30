@@ -1,0 +1,5 @@
+## 
+StepHash broken
+Traffic usability?
+Size value propogating
+Bidir reequirement broken

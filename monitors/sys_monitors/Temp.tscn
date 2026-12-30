@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cx5ce2m3s86v0"]
+
+[ext_resource type="Script" uid="uid://l3i3ece7tfnu" path="res://addons/Link to monitors/sys_monitors/temp.gd" id="1_cqpqx"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cqpqx"]
+content_margin_left = 20.0
+content_margin_right = 20.0
+bg_color = Color(0.5159443, 0, 0.10455566, 1)
+border_width_left = 12
+border_width_top = 12
+border_width_right = 12
+border_width_bottom = 12
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="Temp" type="PanelContainer" unique_id=1666637046]
+theme_override_styles/panel = SubResource("StyleBoxFlat_cqpqx")
+script = ExtResource("1_cqpqx")
+
+[node name="Label" type="Label" parent="." unique_id=395150055]
+layout_mode = 2
+text = "4sec"
+
+[node name="Timer" type="Timer" parent="." unique_id=2031376474]
+wait_time = 5.0
