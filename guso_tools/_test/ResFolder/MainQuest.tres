@@ -1,12 +1,13 @@
-[gd_resource type="Resource" script_class="GusiSeqChain" format=3 uid="uid://dq5hp02thddpj"]
+[gd_resource type="Resource" script_class="GusiSeqChain" format=3 uid="uid://xxihqoqbguff"]
 
-[ext_resource type="Script" uid="uid://dy1q75quqhs43" path="res://addons/gusi_sequensor/event_container.gd" id="1_6225a"]
-[ext_resource type="Resource" uid="uid://1j606816y0k" path="res://addons/guso_tools/_test/ResFolder/MainQuest/First.tres" id="2_cm6pg"]
-[ext_resource type="Resource" uid="uid://dbt2qlvc5vtla" path="res://addons/guso_tools/_test/ResFolder/MainQuest/Second.tres" id="3_lmryc"]
-[ext_resource type="Resource" uid="uid://dy0oxo4kt0vyp" path="res://addons/guso_tools/_test/ResFolder/MainQuest/Final.tres" id="4_1rela"]
-[ext_resource type="Script" uid="uid://df3gpf6a5bx0q" path="res://addons/gusi_sequensor/chain_container.gd" id="5_lb7v4"]
+[ext_resource type="Script" uid="uid://dy1q75quqhs43" path="res://addons/Link to gusi_sequensor/event_container.gd" id="1_akdj3"]
+[ext_resource type="Resource" uid="uid://i4ccfr2mfokt" path="res://addons/Link to guso_tools/_test/ResFolder/MainQuest/First.tres" id="2_1fjpc"]
+[ext_resource type="Resource" uid="uid://jejxsi3muxk5" path="res://addons/Link to guso_tools/_test/ResFolder/MainQuest/Second.tres" id="3_naxcv"]
+[ext_resource type="Resource" uid="uid://wo040tm044qb" path="res://addons/Link to guso_tools/_test/ResFolder/MainQuest/Final.tres" id="4_7aa5n"]
+[ext_resource type="Script" uid="uid://df3gpf6a5bx0q" path="res://addons/Link to gusi_sequensor/chain_container.gd" id="5_slbmm"]
 
 [resource]
-script = ExtResource("5_lb7v4")
-_conts = Array[ExtResource("1_6225a")]([ExtResource("2_cm6pg"), ExtResource("3_lmryc"), ExtResource("4_1rela")])
+script = ExtResource("5_slbmm")
+nom = "MainQuest"
+_conts = Array[ExtResource("1_akdj3")]([ExtResource("2_1fjpc"), ExtResource("3_naxcv"), ExtResource("4_7aa5n")])
 mode = 0

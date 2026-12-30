@@ -1,10 +1,11 @@
-[gd_resource type="Resource" script_class="GusiSeqChain" format=3 uid="uid://81cxpo8lvnsv"]
+[gd_resource type="Resource" script_class="GusiSeqChain" format=3 uid="uid://ckfkl0n33h5hk"]
 
-[ext_resource type="Script" uid="uid://dy1q75quqhs43" path="res://addons/gusi_sequensor/event_container.gd" id="1_dn7g7"]
-[ext_resource type="Resource" uid="uid://be3modkuvo08d" path="res://addons/guso_tools/_test/ResFolder/Train/R.tres" id="2_i7q38"]
-[ext_resource type="Script" uid="uid://df3gpf6a5bx0q" path="res://addons/gusi_sequensor/chain_container.gd" id="3_armtb"]
+[ext_resource type="Script" uid="uid://dy1q75quqhs43" path="res://addons/Link to gusi_sequensor/event_container.gd" id="1_bnsqx"]
+[ext_resource type="Resource" uid="uid://bhxk7fufijscf" path="res://addons/Link to guso_tools/_test/ResFolder/Train/R.tres" id="2_c5gw2"]
+[ext_resource type="Script" uid="uid://df3gpf6a5bx0q" path="res://addons/Link to gusi_sequensor/chain_container.gd" id="3_muv8s"]
 
 [resource]
-script = ExtResource("3_armtb")
-_conts = Array[ExtResource("1_dn7g7")]([ExtResource("2_i7q38")])
+script = ExtResource("3_muv8s")
+nom = "Train"
+_conts = Array[ExtResource("1_bnsqx")]([ExtResource("2_c5gw2")])
 max_cycles = 9999

@@ -1,9 +1,9 @@
 Chain MainQuest Mandatory:
 	Cont First 0.2 0.2:
-		Event Fisting:
-			Page Cock 
+		Event Fist:
+			Page Sar 
 	Cont Second 0.1:
-		Event Sas:
+		Event Sasa:
 			Page Kek 
 	Cont Final:
 		Event EFinal:
@@ -14,13 +14,13 @@ Chain MainQuest Mandatory:
 Chain FQuest Quest:
 	Cont QStart 0.2 0.5:
 		Event S:
-			MPage Cock "FirstPage,SecondPage,ThirdPage"
+			MPage Mpagage "FirstPage,SecondPage,ThirdPage"
 	Cont QEnd:
 		Event Os:
-			Page Kek:
+			Page Kekas:
 				A Eda:
 					Page Ok
-				CA Sas
+				CA Sasa
 
 Chain Train Random:
 	Cont R 0.2 0.2:

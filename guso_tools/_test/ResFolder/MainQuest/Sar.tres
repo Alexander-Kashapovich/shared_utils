@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="GusoPage" format=3 uid="uid://pi4j6yq4p5y4"]
+
+[ext_resource type="Script" uid="uid://b02rtgaufo7ek" path="res://addons/Link to guso_events/answers/answer.gd" id="1_rx2ll"]
+[ext_resource type="Script" uid="uid://c5dq5r7hsclxt" path="res://addons/Link to guso_events/blackboard_items/bb.gd" id="2_1yr27"]
+[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="3_sjt77"]
+
+[sub_resource type="Resource" id="Resource_cs0yo"]
+script = ExtResource("2_1yr27")
+editor_bb = Dictionary[String, Variant]({})
+
+[resource]
+script = ExtResource("3_sjt77")
+_text = "Sar"
+bb_update = SubResource("Resource_cs0yo")

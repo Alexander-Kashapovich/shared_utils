@@ -1,9 +1,0 @@
-[gd_resource type="Resource" script_class="GusoConditionalAnswer" format=3 uid="uid://cd4q6bytrali0"]
-
-[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="1_yvh0m"]
-[ext_resource type="Script" uid="uid://cm28cnngmxsbr" path="res://addons/Link to guso_events/answers/trialed_answer.gd" id="2_40tg3"]
-[ext_resource type="Script" uid="uid://y8sct8m1wbx5" path="res://addons/Link to guso_events/answers/tests/answer_trial.gd" id="3_hutls"]
-
-[resource]
-script = ExtResource("2_40tg3")
-_text = "One"

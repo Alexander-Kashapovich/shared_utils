@@ -1,12 +1,13 @@
-[gd_resource type="Resource" script_class="GusoEvent" format=3 uid="uid://c3jseo3ssxfrd"]
+[gd_resource type="Resource" script_class="GusoEvent" format=3 uid="uid://c0rs4sn4dkgwd"]
 
-[ext_resource type="Script" uid="uid://cpals1rp0pqky" path="res://addons/Link to guso_events/event.gd" id="1_cwkjd"]
-[ext_resource type="Resource" uid="uid://chb8yy7vtvy1e" path="res://addons/guso_tools/_test/ResFolder/MainQuest/Norm.tres" id="2_w1rjr"]
-[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="3_buurl"]
+[ext_resource type="Script" uid="uid://cpals1rp0pqky" path="res://addons/Link to guso_events/event.gd" id="1_3v2nv"]
+[ext_resource type="Resource" uid="uid://dak37gxmfwx7e" path="res://addons/Link to guso_tools/_test/ResFolder/MainQuest/Norm.tres" id="2_pedd3"]
+[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="3_ldc84"]
 
 [resource]
-script = ExtResource("1_cwkjd")
-start_pages = Dictionary[int, ExtResource("3_buurl")]({
-0: ExtResource("2_w1rjr")
+script = ExtResource("1_3v2nv")
+nom = "EFinal"
+start_pages = Dictionary[int, ExtResource("3_ldc84")]({
+0: ExtResource("2_pedd3")
 })
-start_page = ExtResource("2_w1rjr")
+start_page = ExtResource("2_pedd3")

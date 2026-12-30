@@ -1,8 +1,8 @@
-[gd_resource type="Resource" script_class="GusoAnswer" format=3 uid="uid://rw5lhsytdnaj"]
+[gd_resource type="Resource" script_class="GusoAnswer" format=3 uid="uid://cpgg2gesiq7n7"]
 
-[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="1_tmkn0"]
-[ext_resource type="Script" uid="uid://b02rtgaufo7ek" path="res://addons/Link to guso_events/answers/answer.gd" id="2_gqrlf"]
+[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="1_nq4fw"]
+[ext_resource type="Script" uid="uid://b02rtgaufo7ek" path="res://addons/Link to guso_events/answers/answer.gd" id="2_4a755"]
 
 [resource]
-script = ExtResource("2_gqrlf")
+script = ExtResource("2_4a755")
 _text = "No"

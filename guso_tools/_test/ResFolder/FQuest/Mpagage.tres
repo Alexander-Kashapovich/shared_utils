@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="GusoMultiPage" format=3 uid="uid://ba66nb6jeyq8r"]
+
+[ext_resource type="Script" uid="uid://b02rtgaufo7ek" path="res://addons/Link to guso_events/answers/answer.gd" id="1_1kcvm"]
+[ext_resource type="Script" uid="uid://c5dq5r7hsclxt" path="res://addons/Link to guso_events/blackboard_items/bb.gd" id="2_jd0bv"]
+[ext_resource type="Script" uid="uid://ck27evhq7l1pl" path="res://addons/Link to guso_events/page/event_multipage.gd" id="3_rosm3"]
+
+[sub_resource type="Resource" id="Resource_rwo2i"]
+script = ExtResource("2_jd0bv")
+editor_bb = Dictionary[String, Variant]({})
+
+[resource]
+script = ExtResource("3_rosm3")
+_textes = PackedStringArray("FirstPage", "SecondPage", "ThirdPage")
+_text = "Mpagage"
+bb_update = SubResource("Resource_rwo2i")

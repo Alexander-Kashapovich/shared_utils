@@ -12,7 +12,7 @@ func save(where:String) -> void:
 	var dir = DirAccess.open(where)
 	
 	for next in _all:
-		next.resource_path = where + next.resource_path
+		next.resource_path = where.path_join(next.resource_path)
 		print(next.resource_path)
 		var folder = next.resource_path.get_base_dir()
 		var err = dir.make_dir_recursive(folder)

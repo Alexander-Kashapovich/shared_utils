@@ -1,8 +1,8 @@
-[gd_resource type="Resource" script_class="GusoAnswer" format=3 uid="uid://og5jhrqctwrp"]
+[gd_resource type="Resource" script_class="GusoAnswer" format=3 uid="uid://ksf1tdm056bi"]
 
-[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="1_ogt0k"]
-[ext_resource type="Script" uid="uid://b02rtgaufo7ek" path="res://addons/Link to guso_events/answers/answer.gd" id="2_167q0"]
+[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="1_dsj7n"]
+[ext_resource type="Script" uid="uid://b02rtgaufo7ek" path="res://addons/Link to guso_events/answers/answer.gd" id="2_oudln"]
 
 [resource]
-script = ExtResource("2_167q0")
+script = ExtResource("2_oudln")
 _text = "Leave"

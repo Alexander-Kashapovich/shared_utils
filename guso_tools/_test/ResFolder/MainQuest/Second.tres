@@ -1,12 +1,13 @@
-[gd_resource type="Resource" script_class="GusiSeqContainer" format=3 uid="uid://dbt2qlvc5vtla"]
+[gd_resource type="Resource" script_class="GusiSeqContainer" format=3 uid="uid://jejxsi3muxk5"]
 
-[ext_resource type="Script" uid="uid://df7hcuunexm20" path="res://addons/gusi_sequensor/rules/eval_rule.gd" id="1_6jyhv"]
-[ext_resource type="Script" uid="uid://bhvapfcusuow" path="res://addons/gusi_sequensor/rules/filter_rule.gd" id="2_t0s7n"]
-[ext_resource type="Resource" uid="uid://cu1h078tfdbqs" path="res://addons/guso_tools/_test/ResFolder/MainQuest/Sas.tres" id="3_q5xu1"]
-[ext_resource type="Script" uid="uid://dm6pay3njdn3d" path="res://addons/gusi_sequensor/reqs/i_req.gd" id="4_qiq4a"]
-[ext_resource type="Script" uid="uid://dy1q75quqhs43" path="res://addons/gusi_sequensor/event_container.gd" id="5_162l1"]
+[ext_resource type="Script" uid="uid://df7hcuunexm20" path="res://addons/Link to gusi_sequensor/rules/eval_rule.gd" id="1_xpxap"]
+[ext_resource type="Script" uid="uid://bhvapfcusuow" path="res://addons/Link to gusi_sequensor/rules/filter_rule.gd" id="2_33b04"]
+[ext_resource type="Resource" uid="uid://bmlqsxsk7r5b0" path="res://addons/Link to guso_tools/_test/ResFolder/MainQuest/Sasa.tres" id="3_j6hqr"]
+[ext_resource type="Script" uid="uid://dm6pay3njdn3d" path="res://addons/Link to gusi_sequensor/reqs/i_req.gd" id="4_8hf4x"]
+[ext_resource type="Script" uid="uid://dy1q75quqhs43" path="res://addons/Link to gusi_sequensor/event_container.gd" id="5_ivoyl"]
 
 [resource]
-script = ExtResource("5_162l1")
-event = ExtResource("3_q5xu1")
+script = ExtResource("5_ivoyl")
+nom = "Second"
+event = ExtResource("3_j6hqr")
 freq_rate = 0.1

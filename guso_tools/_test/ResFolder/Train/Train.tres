@@ -1,8 +1,8 @@
-[gd_resource type="Resource" script_class="GusoAnswer" format=3 uid="uid://de6b2cnnccwk1"]
+[gd_resource type="Resource" script_class="GusoAnswer" format=3 uid="uid://b8d2anihuihqr"]
 
-[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="1_jewyd"]
-[ext_resource type="Script" uid="uid://b02rtgaufo7ek" path="res://addons/Link to guso_events/answers/answer.gd" id="2_5wrct"]
+[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="1_xqkcr"]
+[ext_resource type="Script" uid="uid://b02rtgaufo7ek" path="res://addons/Link to guso_events/answers/answer.gd" id="2_c0sh7"]
 
 [resource]
-script = ExtResource("2_5wrct")
-_text = "Go"
+script = ExtResource("2_c0sh7")
+_text = "Train"

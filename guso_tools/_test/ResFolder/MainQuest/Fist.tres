@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="GusoEvent" format=3 uid="uid://bv48bbinga8hj"]
+
+[ext_resource type="Script" uid="uid://cpals1rp0pqky" path="res://addons/Link to guso_events/event.gd" id="1_srket"]
+[ext_resource type="Resource" uid="uid://pi4j6yq4p5y4" path="res://addons/Link to guso_tools/_test/ResFolder/MainQuest/Sar.tres" id="2_fkyme"]
+[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="3_l1nor"]
+
+[resource]
+script = ExtResource("1_srket")
+nom = "Fist"
+start_pages = Dictionary[int, ExtResource("3_l1nor")]({
+0: ExtResource("2_fkyme")
+})
+start_page = ExtResource("2_fkyme")

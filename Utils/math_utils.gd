@@ -67,7 +67,7 @@ static func argmax(dict:Dictionary) -> Variant:
 	var best_key:Variant = null
 	var best_val:float = -INF
 	
-	for key:int in dict.keys():
+	for key:Variant in dict.keys():
 		var val:float = dict[key]
 		if val > best_val:
 			best_val = val

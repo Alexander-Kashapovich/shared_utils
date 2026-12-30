@@ -1,17 +1,17 @@
-[gd_resource type="Resource" script_class="GusoPage" format=3 uid="uid://chb8yy7vtvy1e"]
+[gd_resource type="Resource" script_class="GusoPage" format=3 uid="uid://dak37gxmfwx7e"]
 
-[ext_resource type="Script" uid="uid://b02rtgaufo7ek" path="res://addons/Link to guso_events/answers/answer.gd" id="1_fqdbo"]
-[ext_resource type="Resource" uid="uid://d1820hxyi54m2" path="res://addons/guso_tools/_test/ResFolder/MainQuest/Go.tres" id="2_11bjs"]
-[ext_resource type="Resource" uid="uid://rw5lhsytdnaj" path="res://addons/guso_tools/_test/ResFolder/MainQuest/No.tres" id="3_8xhth"]
-[ext_resource type="Script" uid="uid://c5dq5r7hsclxt" path="res://addons/Link to guso_events/blackboard_items/bb.gd" id="4_6qfm6"]
-[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="5_x7agf"]
+[ext_resource type="Script" uid="uid://b02rtgaufo7ek" path="res://addons/Link to guso_events/answers/answer.gd" id="1_bf30d"]
+[ext_resource type="Resource" uid="uid://bpn77tmxa0fjo" path="res://addons/Link to guso_tools/_test/ResFolder/MainQuest/Go.tres" id="2_sf6iq"]
+[ext_resource type="Resource" uid="uid://cpgg2gesiq7n7" path="res://addons/Link to guso_tools/_test/ResFolder/MainQuest/No.tres" id="3_2ltdm"]
+[ext_resource type="Script" uid="uid://c5dq5r7hsclxt" path="res://addons/Link to guso_events/blackboard_items/bb.gd" id="4_74rqw"]
+[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="5_55auh"]
 
-[sub_resource type="Resource" id="Resource_w3brv"]
-script = ExtResource("4_6qfm6")
+[sub_resource type="Resource" id="Resource_77pfu"]
+script = ExtResource("4_74rqw")
 editor_bb = Dictionary[String, Variant]({})
 
 [resource]
-script = ExtResource("5_x7agf")
-_text = "Eto norm"
-_answers = Array[ExtResource("1_fqdbo")]([ExtResource("2_11bjs"), ExtResource("3_8xhth")])
-bb_update = SubResource("Resource_w3brv")
+script = ExtResource("5_55auh")
+_text = "Norm"
+_answers = Array[ExtResource("1_bf30d")]([ExtResource("2_sf6iq"), ExtResource("3_2ltdm")])
+bb_update = SubResource("Resource_77pfu")

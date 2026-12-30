@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="GusoEvent" format=3 uid="uid://bmlqsxsk7r5b0"]
+
+[ext_resource type="Script" uid="uid://cpals1rp0pqky" path="res://addons/Link to guso_events/event.gd" id="1_e87tj"]
+[ext_resource type="Resource" uid="uid://btpnrjjndw860" path="res://addons/Link to guso_tools/_test/ResFolder/MainQuest/Kek.tres" id="2_7uaol"]
+[ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="3_honco"]
+
+[resource]
+script = ExtResource("1_e87tj")
+nom = "Sasa"
+start_pages = Dictionary[int, ExtResource("3_honco")]({
+0: ExtResource("2_7uaol")
+})
+start_page = ExtResource("2_7uaol")

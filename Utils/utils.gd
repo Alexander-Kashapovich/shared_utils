@@ -27,8 +27,10 @@ static func packed_sum(a:PackedFloat64Array) -> float:
 	var res:float
 	for i in a:res += i
 	return res
-#????
-static func dict_size(dict:Dictionary) -> int:
+
+
+#k is int
+static func key_count(dict:Dictionary) -> int:
 	var res:int = 0
 	for key:int in dict:
 		res += key

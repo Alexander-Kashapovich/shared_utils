@@ -1,12 +1,13 @@
-[gd_resource type="Resource" script_class="GusoEvent" format=3 uid="uid://bri3tnchhn83o"]
+[gd_resource type="Resource" script_class="GusoEvent" format=3 uid="uid://cqw7lx2f0mk21"]
 
 [ext_resource type="Script" uid="uid://cpals1rp0pqky" path="res://addons/Link to guso_events/event.gd" id="1_yx2g2"]
-[ext_resource type="Resource" uid="uid://bxu68c45jbk8q" path="res://addons/guso_tools/_test/ResFolder/FQuest/Kek.tres" id="2_e4vcy"]
+[ext_resource type="Resource" uid="uid://bjllmposfiwhp" path="res://addons/Link to guso_tools/_test/ResFolder/FQuest/Kekas.tres" id="2_t7san"]
 [ext_resource type="Script" uid="uid://bew0kola6bbvd" path="res://addons/Link to guso_events/page/event_page.gd" id="3_fg7ww"]
 
 [resource]
 script = ExtResource("1_yx2g2")
+nom = "Os"
 start_pages = Dictionary[int, ExtResource("3_fg7ww")]({
-0: ExtResource("2_e4vcy")
+0: ExtResource("2_t7san")
 })
-start_page = ExtResource("2_e4vcy")
+start_page = ExtResource("2_t7san")

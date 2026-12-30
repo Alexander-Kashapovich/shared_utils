@@ -1,10 +1,11 @@
-[gd_resource type="Resource" script_class="GusiSeqChain" format=3 uid="uid://xkr6tor8e72y"]
+[gd_resource type="Resource" script_class="GusiSeqChain" format=3 uid="uid://36wwxjcrb7c3"]
 
-[ext_resource type="Script" uid="uid://dy1q75quqhs43" path="res://addons/gusi_sequensor/event_container.gd" id="1_yhxej"]
-[ext_resource type="Resource" uid="uid://cj4be4j7p5nrd" path="res://addons/guso_tools/_test/ResFolder/Loot/R.tres" id="2_cmwib"]
-[ext_resource type="Script" uid="uid://df3gpf6a5bx0q" path="res://addons/gusi_sequensor/chain_container.gd" id="3_qavgt"]
+[ext_resource type="Script" uid="uid://dy1q75quqhs43" path="res://addons/Link to gusi_sequensor/event_container.gd" id="1_iseve"]
+[ext_resource type="Resource" uid="uid://csg2xc4xj8208" path="res://addons/Link to guso_tools/_test/ResFolder/Loot/R.tres" id="2_6rgwt"]
+[ext_resource type="Script" uid="uid://df3gpf6a5bx0q" path="res://addons/Link to gusi_sequensor/chain_container.gd" id="3_2belm"]
 
 [resource]
-script = ExtResource("3_qavgt")
-_conts = Array[ExtResource("1_yhxej")]([ExtResource("2_cmwib")])
+script = ExtResource("3_2belm")
+nom = "Loot"
+_conts = Array[ExtResource("1_iseve")]([ExtResource("2_6rgwt")])
 max_cycles = 9999
